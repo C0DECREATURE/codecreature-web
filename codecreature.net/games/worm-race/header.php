@@ -59,6 +59,9 @@
 				$cooldown_end = $_SESSION["last_feed"] + $_SESSION["last_cooldown"];
 				// if cooldown ends in the future
 				if ($cooldown_end > time()) {
+					echo "let now = Math.floor(Date.now() / 1000);";
+					echo "console.log('last feeding: ".$_SESSION["last_feed"]."','cooldown ends: ".$cooldown_end."');
+								console.log('server time: ".time()."','javascript time: '+now);";
 					echo "sessionStorage.setItem('cooldownEnds',$cooldown_end);";
 				}
 			}
