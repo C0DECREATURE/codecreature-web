@@ -30,8 +30,11 @@
 			// text to display in the header
 			let displayText = "";
 			
-			// if the cooldown ended in the past, clear the stored cooldown
-			if (cooldownEnds < now) {
+			// get the seconds left until cooldown ends
+			let cooldown = cooldownEnds - now;
+			
+			// if the cooldown ended in the past, or less than one second in the future, clear the stored cooldown
+			if (cooldown < 1) {
 				canFeed = true;
 				updateFeedButtons();
 				clearInterval(headerCooldownInterval);
@@ -39,8 +42,6 @@
 			// if the cooldown ends in the future
 			} else {
 				canFeed = false;
-				// get the seconds until cooldown ends
-				let cooldown = cooldownEnds - now;
 				// convert into display text
 				displayText += "Feed again in ";
 				let minutes = Math.floor(cooldown / 60);
@@ -62,6 +63,11 @@
 					echo "let now = Math.floor(Date.now() / 1000);";
 					echo "console.log('last feeding: ".$_SESSION["last_feed"]."','cooldown ends: ".$cooldown_end."');
 								console.log('server time: ".time()."','javascript time: '+now);";
+					echo "console.log('calculated offset: '+(Math.ceil(Date.now() / 1000) - ".time()."));";
+								
+					// adjust for the difference between javascript's calculated UNIX time and the server's
+					// I don't know why this is a thing on some devices, but it is
+					echo "let cooldownEnds = $cooldown_end + (Math.ceil(Date.now() / 1000) - ".time().");";
 					echo "sessionStorage.setItem('cooldownEnds',$cooldown_end);";
 				}
 			}
