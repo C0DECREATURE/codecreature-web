@@ -60,11 +60,6 @@
 				$cooldown_end = $_SESSION["last_feed"] + $_SESSION["last_cooldown"];
 				// if cooldown ends in the future
 				if ($cooldown_end > time()) {
-					echo "let now = Math.floor(Date.now() / 1000);";
-					echo "console.log('last feeding: ".$_SESSION["last_feed"]."','cooldown ends: ".$cooldown_end."');
-								console.log('server time: ".time()."','javascript time: '+now);";
-					echo "console.log('calculated offset: '+(Math.ceil(Date.now() / 1000) - ".time()."));";
-								
 					// adjust for the difference between javascript's calculated UNIX time and the server's
 					// I don't know why this is a thing on some devices, but it is
 					echo "let cooldownOffset = Math.floor(Date.now() / 1000) - ".time().";";
