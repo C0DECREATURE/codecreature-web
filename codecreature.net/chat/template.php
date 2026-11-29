@@ -64,8 +64,8 @@ $user_auth = getAuthorization($user_id);
 			?>
 			window.top.postMessage(`{"type":"newChatroom","name":"${chatroomName}"}`, '*');
 		</script>
-    <script src="/chat/liveChat.js?fileversion=202611192"></script>
-    <script src="/chat/chatFunctions.js?fileversion=20261119"></script>
+    <script src="/chat/liveChat.js?fileversion=20261128"></script>
+    <script src="/chat/chatFunctions.js?fileversion=20261128"></script>
 		
 		<base target="_top">
 </head>
