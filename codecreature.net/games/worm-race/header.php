@@ -67,9 +67,9 @@
 								
 					// adjust for the difference between javascript's calculated UNIX time and the server's
 					// I don't know why this is a thing on some devices, but it is
-					echo "let cooldownOffset = Math.ceil(Date.now() / 1000) - ".time().";";
-					echo "let cooldownEnds = $cooldown_end + (cooldownOffset * 2);";
-					echo "sessionStorage.setItem('cooldownEnds',$cooldown_end);";
+					echo "let cooldownOffset = Math.floor(Date.now() / 1000) - ".time().";";
+					echo "let cooldownEnds = $cooldown_end + cooldownOffset;";
+					echo "sessionStorage.setItem('cooldownEnds',cooldownEnds);";
 				}
 			}
 		?>
