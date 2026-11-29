@@ -7,6 +7,8 @@ function hideRightClickMenus() {
 function openRightClickMenu(e,id,dataParams={}) {
 	// prevent default right click menu opening
 	e.preventDefault();
+	// hide all menus initially
+	hideRightClickMenus();
 	// display the menu at the click location
 	let menu = document.getElementById(id);
 	menu.classList.remove('hidden');
