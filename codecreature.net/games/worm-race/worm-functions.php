@@ -492,7 +492,7 @@ function getSeasonFansDisplay($season) {
 				$un = getUsername(intval($id));
 				echo '<div class="leaderboard-entry">
 								<span class="rank">#'.$i.'</span>
-								<span class="user">'.$un.'</span>
+								<a class="user" href="/u/'.$un.'">'.$un.'</a>
 								<span class="count">'.$count.'</span>
 							</div>';
 				$i += 1;
