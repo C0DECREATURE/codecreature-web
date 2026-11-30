@@ -48,7 +48,7 @@ $user_auth = getAuthorization($user_id);
 		<!--base stylesheet-->
 		<link href="/style.css?fileversion=20260928" rel="stylesheet" type="text/css" media="all">
 		<!--bbcode stylesheet-->
-		<link href="/chat/bbcode.css?fileversion=20261119" rel="stylesheet" type="text/css" media="all">
+		<link href="/chat/bbcode.css?fileversion=20261130" rel="stylesheet" type="text/css" media="all">
 		<!--chat stylesheet-->
 		<link href="/chat/chat.css?fileversion=202611192" rel="stylesheet" type="text/css" media="all">
 		
