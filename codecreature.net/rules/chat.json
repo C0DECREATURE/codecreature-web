@@ -25,7 +25,7 @@
 	},
 	{
 		"title":"Follow mandatory spoiler warnings.",
-		"details":"BBCode <a href='/chat/bbcode#spoiler'>spoiler tags</a> are <em>required</em> for images larger than 100x100 pixels that flash at a rate above 3 times per second, and for realistic violence/gore. Violence/gore featuring hate crimes, self harm, or IRL serious injury are not permitted, even with a spoiler. Warnings for all other content are up to user discretion."
+		"details":"BBCode <a href='/chat/bbcode#spoiler'>spoiler tags</a> are <em>required</em> for images larger than 100x100 pixels that flash at a rate above 3 times per second, and for realistic violence/gore. For these, include a note <em>outside</em> the tag indicating the reason (e.g. \"flash warning.\") Violence/gore featuring hate crimes, self harm, or IRL serious injury are not permitted, even with a spoiler. Warnings for all other content are up to user discretion."
 	},
 	{
 		"title":"Avoid excessive serious or heavy discussion.",
