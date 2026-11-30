@@ -293,6 +293,16 @@
 			<section class="category" id="accessibility">
 				<header><h2>accessibility</h2></header>
 				
+				<div class="style" id="spoiler">
+					<h4>[spoiler] spoilers</h4>
+					<div class="format">[spoiler]...[/spoiler]</div>
+					<div class="description">
+						The [spoiler] tag allows you to black out its contents. The contents will only be visible on mouse hover. Images can be included inside of spoiler tags.
+						<hr>
+						If you use this tag to provide warnings, please include context <strong>outside</strong> the spoiler tag. For example: "bible spoilers [spoiler]rip jesus[/spoiler]"
+					</div>
+				</div>
+				
 				<div class="style" id="alt">
 					<h4>[alt] alt text</h4>
 					<div class="format">[alt=alt text]...[/alt]</div>

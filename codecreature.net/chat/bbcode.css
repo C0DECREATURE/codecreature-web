@@ -1,9 +1,29 @@
 /* spoiler text */
-.bbcode_spoiler:not(:hover) {
-	background: var(--blue);
-	color: var(--blue);
+.bbcode_spoiler {
+	display: inline-block;
+	position: relative;
 }
-.bbcode_spoiler::selection { background: var(--blue); color: var(--white); }
+.bbcode_spoiler:after {
+	content: '';
+	position: absolute; display: block;
+	top: 0; left: 0; width: 100%; height: 100%;
+	background: var(--blue);
+	background-image: url('/graphix/bg/pencil_scribble.jpg');
+	background-blend-mode: screen;
+	color: var(--blue);
+	border-radius: .25em;
+	pointer-events: none;
+	user-select: none;
+}
+.bbcode_spoiler:hover:after,
+.bbcode_spoiler:focus:after,
+.bbcode_spoiler:focus-visible:after,
+.bbcode_spoiler:active:after {
+	display: none;
+}
+.bbcode_spoiler:not(:hover,:focus,:focus-visible,:active) > * {
+	visibility: hidden;
+}
 
 /* quotes */
 .bbcode_quote {
