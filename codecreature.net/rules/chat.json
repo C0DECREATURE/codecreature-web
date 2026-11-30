@@ -8,16 +8,8 @@
 		"details":"It's annoying and a waste of data."
 	},
 	{
-		"title":"No hyper-explicit sexual content.",
-		"details":"Includes erotic images, roleplay, detailed descriptions, or content regarding your personal sex life. Absolutely no sexual comments directed at other users. Occasional vague references or mild jokes are fine. Discussion of the non-sexual aspects of media that contains sex scenes (e.g. a rated R movie) is also allowed."
-	},
-	{
 		"title":"Respect anonymity.",
 		"details":"Do not press people for identity details, including age, name, location, or off-site contact information. It is up to each user what they choose to disclose. This includes anonymous users."
-	},
-	{
-		"title":"Avoid excessive serious or heavy discussion.",
-		"details":"This isn't the place for political debates, excessive venting/complaining, serious mental health topics, etc. A small amount of political content is fine. Also, this is a public group chat, and therefore not an appropriate place for inside jokes or private conversations."
 	},
 	{
 		"title":"English only.",
@@ -26,6 +18,18 @@
 	{
 		"title":"Keep it legal.",
 		"details":"This site is hosted in the USA. Don't post anything here that would get me, or you, in serious trouble with the government."
+	},
+	{
+		"title":"No hyper-explicit sexual content.",
+		"details":"Includes erotic images, roleplay, detailed descriptions, or content regarding your personal sex life. Absolutely no sexual comments directed at other users. Occasional vague references or mild jokes are fine. Discussion of the non-sexual aspects of media that contains sex scenes (e.g. a rated R movie) is also allowed."
+	},
+	{
+		"title":"Follow mandatory spoiler warnings.",
+		"details":"BBCode <a href='/chat/bbcode#spoiler'>spoiler tags</a> are <em>required</em> for images larger than 150x150 pixels that flash at a rate above 3 times per second, and for realistic violence/gore. Violence/gore featuring hate crimes, self harm, or IRL serious injury are not permitted, even with a spoiler. Warnings for all other content are up to user discretion."
+	},
+	{
+		"title":"Avoid excessive serious or heavy discussion.",
+		"details":"This isn't the place for political debates, excessive venting/complaining, serious mental health topics, etc. A small amount of political content is fine. Also, this is a public group chat, and therefore not an appropriate place for inside jokes or private conversations."
 	},
 	{
 		"title":"This is not a neutral space.",

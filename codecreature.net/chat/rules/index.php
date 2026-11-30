@@ -54,7 +54,7 @@
 		<main>
 			<p>This is a tiny personal website with a very small community, so I'm generally trusting you to behave yourselves!
 				<br>If you're unsure, here are some general guidelines.</p>
-			</p>Last update: 11/16/2026</p>
+			</p>Last update: 11/30/2026</p>
 			
 			<ol>
 				<?php
