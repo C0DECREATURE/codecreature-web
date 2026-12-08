@@ -1,6 +1,7 @@
 <?php
 $galleryTitle = "Gallery";
 
+$oc["headerName"] = $oc["name"];
 if (!empty($oc["multicolorHeaders"]) && $oc["multicolorHeaders"]) {
 	// returns the given text in multicolored letter format
 	function multicolorText($str) {
@@ -12,7 +13,7 @@ if (!empty($oc["multicolorHeaders"]) && $oc["multicolorHeaders"]) {
 		$output .= "</span>";
 		return $output;
 	}
-	$oc["mcName"] = multicolorText($oc["name"]);
+	$oc["headerName"] = multicolorText($oc["headerName"]);
 	$galleryTitle = multicolorText($galleryTitle);
 }
 ?>
@@ -70,7 +71,7 @@ if (!empty($oc["multicolorHeaders"]) && $oc["multicolorHeaders"]) {
 					<?php if (hasCustom("about header")) {
 						include $_SERVER["DOCUMENT_ROOT"].$oc["path"]."about-header.php";
 					} else { ?>
-					<h1><?php echo $oc["mcName"]; ?></h1>
+					<h1><?php echo $oc["headerName"]; ?></h1>
 					<p class="subheader-mini">the</p>
 					<p class="subheader"><?php echo $oc["species"]; ?></p>
 					<?php } ?>
