@@ -1,0 +1,7 @@
+@font-face {
+	font-family: "Hultog"; font-display: swap; src: url('/fonts/Hultog/Hultog.ttf');
+	font-weight: normal; font-style: normal; }
+@font-face {
+	font-family: "Hultog"; font-display: swap; src: url('/fonts/DSDigital/HultogItalic.ttf');
+	font-weight: normal; font-style: italic; }
+.txt-hultog { font-family: 'Hultog', serif; }

@@ -18,6 +18,8 @@ $fonts = [
 				"link"=>"https://www.1001fonts.com/letteromatic-font.html"],
 		["name"=>"Mabook", "credit"=>"Khurasan",
 				"link"=>"https://www.dafont.com/mabook.font"],
+		["name"=>"Hultog", "credit"=>"S. John Ross",
+				"link"=>"https://www.1001fonts.com/hultog-font.html"],
 	],
 	"decorative"=>[
 		["name"=>"Super Comic", "credit"=>"singlelinestudio",
