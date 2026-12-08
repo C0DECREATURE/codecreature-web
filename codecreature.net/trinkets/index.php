@@ -24,7 +24,7 @@
 		
 		<!--this page's stylesheets-->
 		<link href="trinkets-default.css?fileversion=20261208" rel="stylesheet" type="text/css" media="all">
-		<link href="my-stuff.css?fileversion=20261208" rel="stylesheet" type="text/css" media="all">
+		<link href="my-stuff.css?fileversion=202612082" rel="stylesheet" type="text/css" media="all">
 		<link href="book.css?fileversion=20261004" rel="stylesheet" type="text/css" media="all">
 		<!-- this page's scripts -->
 		<script src="magnifying-glass.js?fileversion=20261004"></script>
@@ -353,7 +353,7 @@
 				<img src="images/kind_to_animals.png" alt="" style="left: -30px; top: 804px; scale: .800;">
 				
 				<!-- LOBSTER BOX -->
-				<div id="lobster-box" style="left: -770px; top: 1083px; scale: .800;">
+				<div id="lobster-box" style="left: -517px; top: 1249px; scale: .800;">
 					<img src="images/lobster_box.png" alt="">
 					<button class="top">
 						<div class="interactive-area"></div>

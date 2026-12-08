@@ -362,7 +362,7 @@ body:before {
 #iron-owl:hover .top { transform: translateY(-5%); }
 #iron-owl img:not(:first-child) { position: absolute; top: 0; left: 0; }
 
-#lobster-box { position: relative; pointer-events: none; }
+#lobster-box { position: absolute; pointer-events: none; }
 #lobster-box .top, #lobster-box .top .interactive-area {
 	position: absolute;
 	top: 0; left: 0;
