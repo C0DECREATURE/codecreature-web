@@ -23,8 +23,8 @@
 		<script src="/codefiles/page-settings.min.js?fileversion=20261004"></script>
 		
 		<!--this page's stylesheets-->
-		<link href="trinkets-default.css?fileversion=20261004" rel="stylesheet" type="text/css" media="all">
-		<link href="my-stuff.css?fileversion=20261004" rel="stylesheet" type="text/css" media="all">
+		<link href="trinkets-default.css?fileversion=20261208" rel="stylesheet" type="text/css" media="all">
+		<link href="my-stuff.css?fileversion=20261208" rel="stylesheet" type="text/css" media="all">
 		<link href="book.css?fileversion=20261004" rel="stylesheet" type="text/css" media="all">
 		<!-- this page's scripts -->
 		<script src="magnifying-glass.js?fileversion=20261004"></script>
@@ -57,15 +57,26 @@
 		</div></div>
 		
 		<div id="findables">
-			<button class="navbutton" onclick="document.getElementById('findables').querySelector('.details').classList.toggle('closed');findables.startISpy();">
+			<button class="navbutton" onclick="
+			document.getElementById('findables').querySelector('.details').classList.toggle('closed');
+			findables.startISpy();
+			">
 				<div class="paper-popout"><span>I Spy</span></div>
 				<img class="icon" src="images/magnifying_glass_charm.png" alt="I Spy">
 			</button>
 			<div class="details closed"><div class="wrapper">
-				Find and click these objects! Undiscovered objects will display a magnifier cursor when hovered.
+				Find and click these objects! Undiscovered items show a <img src="/graphix/cursors/victorian_magnifier.png" alt="" class="emoji"> magnifying glass cursor when hovered over.
 				<ol id="findables-list"></ol>
+				<button onclick="body.classList.toggle('highlight-findables');">highlight missing</button>
+				<button onclick="this.closest('.details').classList.add('closed')">close</button>
+			</div></div>
+			<div popover id="findables-certificate" class="framed landscape"><div class="wrapper">
+				You completed I Spy!
 			</div></div>
 			<script>
+				// uncomment below line to show certificate immediately
+				// document.getElementById('findables-certificate').showPopover();
+				
 				let findables = {
 					iSpy: false, // whether I Spy mode has been started
 					displayNames: {
@@ -73,6 +84,7 @@
 						"moon": "Crescent Moons",
 						"key": "Keys",
 						"humanimal": "Human-Faced Animals",
+						"crown": "Crowns",
 					},
 					total: {},
 					foundCount: {},
@@ -81,7 +93,22 @@
 							let type = el.dataset.findableType;
 							el.dataset.found = "true";
 							findables.foundCount[type] += 1;
-							document.getElementById('findable-'+type).querySelector('.count').innerHTML = findables.foundCount[type];
+							let listEntry = document.getElementById('findable-'+type);
+							listEntry.querySelector('.count').innerHTML = findables.foundCount[type];
+							// if all findables of this type have been found
+							if (findables.foundCount[type] == findables.total[type]) {
+								// style the list entry
+								listEntry.classList.add('done');
+								// check if all findables of ALL types have been found
+								let foundAll = true;
+								for (const [key, value] of Object.entries(findables.total)) {
+									if (findables.foundCount[key] != value) {
+										foundAll = false;
+										break;
+									}
+								}
+								if (foundAll) { console.log("I Spy game complete!"); }
+							}
 						}
 					},
 					startISpy: ()=>{
@@ -111,8 +138,6 @@
 							let name = typeof(findables.displayNames[key]) == "undefined" ? key : findables.displayNames[key];
 							counterEl.innerHTML = `<span class="name">${name}:</span> <span class="count">0</span>/${value}`;
 							document.getElementById("findables-list").appendChild(counterEl);
-							// log type total count
-							console.log(`total ${key} findables: ${value}`);
 						}
 					},
 				};
@@ -148,7 +173,10 @@
 				<button id="palette-button" popovertarget="palettes" class="container glow-focus link" style="left: 73px; top: 245px;">
 					<div class="paper-popout"><span>Palettes</span></div>
 					<img src="images/moon_inkpot.png" alt="" style="width:124px;">
-					<div class="findable" data-findable-type="moon" style="width: 50px; height: 50px; left:36px; top: 82px;">
+					<div class="findable container clipped" data-findable-type="moon">
+						<img src="images/moon_inkpot_moon.png" alt="" style="width:124px;">
+						<div class="clip-area" style="width: 50px; height: 50px; left:36px; top: 82px;">
+					</div>
 				</button>
 				<div popover id="palettes"><div class="wrapper">
 					<h2 class="sr-only">Palettes</h2>
@@ -202,12 +230,15 @@
 				<img id="tarot-fool" class="interactive" src="images/tarot_fool.png" alt="" style="rotate: -38deg; left: 1017px; top: 1413px; width: 192px;">
 				<img src="images/koi_charm.png" alt="" style="rotate: -10deg; left: 523px; top: 1470px;">
 				
-				<div id="shadow-box" class="img-magnifier-container">
-					<img id="shadow-box-img" src="images/shadow_box.png" alt="" width="457" height="1041">
-					<div class="findable" data-findable-type="moon" style="width: 50px; height: 50px; left: 125px; top: 30px;"></div>
+				<div id="shadow-box" class="img-magnifier-container" style="width: 457px; height: 1041px;">
+					<img id="shadow-box-img" src="images/shadow_box.png" alt="" style="width: 100%;">
+					<div class="findable container clipped" data-findable-type="moon">
+						<img src="images/shadow_box_moon.png" alt="" style="width: 100%;">
+						<div class="clip-area" style="width: 50px; height: 50px; left: 125px; top: 30px;"></div>
+					</div>
 				</div>
 				
-				<img src="images/coffin_doily.png" alt="" style="rotate: -11deg; left: 1534px; top: 645px; scale: .800;">
+				<img src="images/coffin_doily.png" alt="" style="rotate: -11deg; left: 1544px; top: 649px; scale: .800;">
 				<img src="images/black_wing.png" alt="" style="rotate: 13deg; left: 1310px; top: 953px; scale: .800;">
 				
 				<!-- GOLD SUN RAYS WINDOW -->
@@ -222,8 +253,7 @@
 				<img src="images/leg_plan_of_the_baby.png" alt="" style="rotate: -8deg; left: 327px; top: 338px;">
 				<img src="images/ant_hill.png" alt="" style="rotate: 3deg; left: 1129px; top: 61px;">
 				<img src="images/thorn_hand.png" class="passthrough" alt="" style="left: 817px; top: 149px;">
-				<img src="images/toad_freak.png" class="findable" data-findable-type="humanimal" alt="" style="left: 855px; top: 539px;">
-				<img src="images/bug_paper_dolls.png" alt="" style="left: 992px; top: 1900px;">
+				<img src="images/toad_freak.png" class="findable" data-findable-type="humanimal" alt="" style="left: 855px; top: 539px; border-radius: 45%;">
 				<img src="images/kill_that_fly.png" alt="" style="left: 675px; top: 780px;">
 				<img src="images/unicorn_shield.png" alt="" style="left: 648px; top: 149px;">
 				<img src="images/medieval_harpy.png" class="findable" data-findable-type="humanimal" alt="" style="left: 1395px; top: 39px;">
@@ -234,7 +264,12 @@
 				<img src="images/thin_lamb.png" alt="" style="rotate: -5deg; left: 1092px; top: 367px;">
 				<img src="images/bar_chain.png" alt="" style="left: 972px; top: -238px; scale: .800;">
 				
-				<img src="images/iron_owl.png" alt="" style="left: 1049px; top: 684px;">
+				<div id="iron-owl" class="container interactive" style="left: 1049px; top: 684px;">
+					<img class="top" src="images/iron_owl_back.png" alt="">
+					<img src="images/iron_owl_bottom.png" alt="">
+					<img class="top" src="images/iron_owl_top.png" alt="">
+				</div>
+				
 				<img src="images/hands_pin.png" alt="" style="z-index: -1; rotate: 15deg; left: 1188px; top: 653px;">
 				
 				<a id="cut-worms" class="interactive container glow-focus" href="/games/worm-race/" style="left: 1271px; top: 730px;">
@@ -242,11 +277,14 @@
 					<img src="images/cut_worms.png" alt="">
 				</a>
 				
-				<img src="images/night_photo.jpg" alt="" style="rotate: -12deg; left: 1925px; top: 1318px;">
+				<img src="images/night_photo.jpg" alt="" style="rotate: -12deg; left: 1899px; top: 1291px; scale: .800">
 				
 				<div class="container" style="left: -278px; top: 491px; scale:.800;">
 					<img src="images/nebra_disc.png" alt="">
-					<div class="findable" data-findable-type="moon" style="width: 91px; height: 177px; left: 255px; top: 106px; rotate: 14deg;"></div>
+					<div class="container findable clipped" data-findable-type="moon">
+						<img src="images/nebra_disc_moon.png" alt="">
+						<div class="clip-area" style="width: 91px; height: 177px; left: 255px; top: 106px; rotate: 14deg;"></div>
+					</div>
 				</div>
 				<!-- SMILING FACE CERAMIC HAND -->
 				<button id="hey-hand" class="clipped interactive container" style="left: 57px; top: 348px; scale: .800;">
@@ -256,10 +294,23 @@
 				<img src="images/etoile.png" class="passthrough" alt="" style="left: 11px; top: 510px; rotate: -20deg; scale: .800;">
 				<img class="findable" data-findable-type="key" src="images/key_bird.png" alt="" style="rotate: -78deg; left: -3px; top: 345px;">
 				
-				<img src="images/secret_teachings_of_all_ages.png" alt="" style="left: -128px; top: -274px; rotate: 11deg; scale: .800;">
+				<div class="container" style="left: -128px; top: -274px; rotate: 11deg; scale: .800;">
+					<img src="images/secret_teachings_of_all_ages.png" alt="">
+					<img class="findable" data-findable-type="key" src="images/secret_teachings_of_all_ages_key.png" alt="" style="clip-path: polygon(36% 28%, 40% 40%, 30% 41%, 29% 28%);">
+					<img class="findable" data-findable-type="moon" src="images/secret_teachings_of_all_ages_moon1.png" alt="" style="clip-path: polygon(70% 29%, 69% 37%, 62% 37%, 63% 29%);">
+					<img class="findable" data-findable-type="moon" src="images/secret_teachings_of_all_ages_moon2.png" alt="" style="clip-path: polygon(79% 39%, 78% 47%, 71% 48%, 71% 39%);">
+					<div class="findable container clipped" data-findable-type="crown">
+						<img src="images/secret_teachings_of_all_ages_crown.png" alt="">
+						<div class="clip-area" style="width: 60px; height: 35px; top: 252px; left: 250px;"></div>
+					</div>
+				</div>
 				<div class="container" style="left: -381px; top: -163px; scale: .7;">
 					<img src="images/wilhelm_pantomime.png" alt="" >
-					<div class="findable" data-findable-type="moon" style="width: 100px; height: 108px; left: 237px; top: -8px;"></div>
+					
+					<div class="findable container clipped" data-findable-type="moon">
+						<img src="images/wilhelm_pantomime_moon.png" alt="" style="filter: none;">
+						<div class="clip-area" style="width: 100px; height: 108px; left: 237px; top: -8px;"></div>
+					</div>
 				</div>
 				<!-- CELESTIAL BOOK -->
 				<button class="book interactive container" style="width: 220px; height: 310px; rotate: -11deg; left: -171px; top: 74px;">
@@ -311,6 +362,14 @@
 				</div>
 				
 				<!----------------- BOTTOM LEFT ------------------>
+				
+				<!-- TAROT HERMIT -->
+				<div class="container interactive" style="left: -485px; top: 1787px; scale: .800; filter: none;
+				clip-path: polygon(24% 83%, 25% 0%, 96% 0%, 97% 23%, 72% 38%, 64% 80%, 100% 87%, 100% 100%, 0% 100%, 0% 86%);">
+					<img src="images/tarot_hermit.png" alt="" style="filter: var(--shadow);">
+					<img class="hover-show" src="images/tarot_hermit_on.png" alt="">
+				</div>
+				
 				<img src="images/star_goose.png" alt="" style="left: -63px; top: 1307px;">
 				<img src="images/soprano_scream.png" alt="" style="rotate: 19deg; left: 82px; top: 1684px;">
 				<img src="images/swan_bead.png" alt="" style="rotate: 20deg; left: 213px; top: 1645px;">
@@ -321,8 +380,12 @@
 					<div class="light hidden"></div>
 					<img src="images/insect_lamp.png" alt="">
 				</div>
-				<img src="images/ancient_idol.png" alt="" style="left: -273px; top: 1997px; scale: .800;">
-				<img src="images/suits_die.png" alt="" style="left: -149px; top: 2128px;">
+				<img src="images/ancient_idol.png" alt="" style="left: -263px; top: 1997px; scale: .800;">
+				
+				<div class="container" style="left: -140px; top: 2128px;">
+					<img src="images/suits_die.png" alt="">
+					<img class="findable" data-findable-type="crown" src="images/suits_die_crown.png" alt="">
+				</div>
 				
 				<!-- POKEMON BOOK -->
 				<a href="/shrines/pokemon" class="book" style="rotate: -8deg; left: 311px; top: 1605px;">
@@ -351,6 +414,9 @@
 						rotate: <?php echo ($MoonAgeFraction * 164) + 20; ?>deg">
 				</div>
 				
+				<!----------------- BOTTOM CENTER ------------------>
+				<img src="images/bug_paper_dolls.png" alt="" style="left: 992px; top: 1900px;">
+				
 				<!----------------- BOTTOM RIGHT ------------------>
 				<!-- GOLD RECTANGLE WINDOW -->
 				<div class="wrapper" style="left: 1536px; top: 1239px;"><div class="window window-80">
@@ -358,6 +424,11 @@
 					<img src="images/gold_frame.png" alt="" style="width:280px;">
 				</div></div>
 				<img src="images/ceramic_cat.png" alt="" style="left: 1661px; top: 1382px;">
+				
+				<div class="findable container clipped" data-findable-type="key" style="rotate: 32deg; left: 1787px; top: 1435px; scale:.800;">
+					<img src="images/key_spikey.png" alt="">
+					<div class="clip-area" style="clip-path: polygon(100% 92%, 51% 100%, 27% 100%, 0% 20%, 0% 0%, 78% 0%, 79% 23%, 62% 35%, 62% 56%, 100% 58%);"></div>
+				</div>
 				
 				<!-- ROUND PEARL PAINTED EYE BROOCH -->
 				<button style="left: 1489px; top: 1565px;">
@@ -367,7 +438,14 @@
 				
 				<img class="passthrough" src="images/hedgehog_shaker.png" alt="" style="left: 1445px; top: 1795px;">
 				<img src="images/green_orb.png" alt="" style="left: 1865px; top: 1511px;">
-				<img src="images/fat_caterpillar.png" alt="" style="rotate: 10deg; left: 1873px; top: 1827px;">
+				<img src="images/fat_caterpillar.png" alt="" style="rotate: 10deg; left: 1865px; top: 1813px;">
+				
+				<img src="images/ornate_ship_chain.png" alt="" style="z-index: -1; left: 1720px; top: 1390px; scale: .800;">
+				<div id="ship" class="interactive" style="left: 1540px; top: 1636px; scale: .800;">
+					<img class="passthrough" src="images/ornate_ship.png" alt="">
+				</div>
+				
+				<img class="findable" data-findable-type="moon" src="images/moon_lady.png" alt="" style="left: 1879px; top: 1757px; scale: .800; clip-path: polygon(59% 0%, 76% 0%, 100% 16%, 100% 52%, 64% 100%, 23% 100%, 0% 74%, 0% 63%, 45% 43%);">
 				
 				<!----------------- TOP RIGHT ------------------>
 				<!-- SPOONS STACK -->
@@ -381,11 +459,6 @@
 				<img src="images/centiworm.png" alt="" style="left: 799px; top: 976px;">
 				
 				<img src="images/green_glass_lanterns.png" alt="" style="left: 1485px; top: -200px; scale: .800;">
-				
-				<img src="images/ornate_ship_chain.png" alt="" style="z-index: -1; left: 1720px; top: 1390px; scale: .800;">
-				<div id="ship" class="interactive" style="left: 1540px; top: 1636px; scale: .800;">
-					<img class="passthrough" src="images/ornate_ship.png" alt="">
-				</div>
 				
 				<!-- EGG DOLL -->
 				<button id="egg-doll" class="clipped" style="rotate: 15deg; left: 480px; top: 1023px;">
@@ -416,7 +489,13 @@
 					<button class="front"><img src="images/finger_pot_front.png" alt=""></button>
 				</div>
 				
-				<img src="images/lion_puppet.png" class="passthrough" alt="" style="left: 547px; top: 1777px; scale: .800;">
+				<div class="container" style="left: 547px; top: 1777px; scale: .800;">
+					<img src="images/lion_puppet.png" alt="">
+					<div class="findable container clipped" data-findable-type="crown">
+						<img src="images/lion_puppet_crown.png" alt="">
+						<div class="clip-area" style="width: 66px; height: 70px; top: -7px; left: 70px;"></div>
+					</div>
+				</div>
 				
 				<img src="images/skeleton_gaze.png" alt="" style="left: 1911px; top: 962px;">
 				<img src="images/ivory_ring.png" alt="" style="left: 1739px; top: 1111px;">
@@ -468,7 +547,10 @@
 					<div class="window-scene"></div>
 					<div class="outer container" id="medieval-frame-rotate" style="pointer-events: initial; transform: rotate(0deg);">
 						<img src="images/medieval_frame_outer.png" alt="">
-						<div class="findable" data-findable-type="moon" style="left: 30px; top: 194px; width: 80px; height: 62px;"></div>
+						<div class="findable container clipped" data-findable-type="moon">	
+							<img src="images/medieval_frame_moon.png" alt="">
+							<div class="clip-area" style="position: absolute; left: 30px; top: 194px; width: 80px; height: 62px;"></div>
+						</div>
 					</div>
 					<img class="inner" src="images/medieval_frame_inner.png" alt="">
 				</div></div>
@@ -498,7 +580,7 @@
 	<script>findables.initElements();</script>
 	
 	<!-- script to enable the dragging movement -->
-	<script src="trinkets-draggable.js?fileversion=20261114"></script>
+	<script src="trinkets-draggable.js?fileversion=20261208"></script>
 	<!-- script for book behavior -->
 	<script src="book.js?fileversion=20261004"></script>
 </html>

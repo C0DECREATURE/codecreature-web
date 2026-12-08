@@ -1,4 +1,4 @@
-<div popover id="credits"><div class="wrapper">
+<div popover id="credits" class="framed"><div class="wrapper">
 	<h2>Credits</h2>
 	
 	<h4>Transparent PNG Blogs</h4>
@@ -69,6 +69,7 @@
 	<ul>
 		<li>Load screen <a href="https://www.1stdibs.com/furniture/folk-art/signs/early-timber-iron-general-waiting-room-railway-sign/id-f_35573692/">'Waiting Room' railway sign</a>, 1920s</li>
 		<li>Brown paper tape from <a href="https://www.hiclipart.com/free-transparent-background-png-clipart-qbxrv">HiClipart</a></li>
+		<li>I Spy paper background by <a href="https://resourceboy.com/textures/torn-paper-textures/">Resource Boy</a></li>
 		<li>Paint swipes on palette buttons from <a href="https://www.onlygfx.com/?s=Paint+Brush+Stroke">OnlyGFX</a></li>
 		<li>Arrow cursor image from an <a href="https://www.1stdibs.com/jewelry/necklaces/pendant-necklaces/antique-diamond-arrow-pendant-14k-gold/id-j_26000222/">antique diamond arrow pendant</a>, early 20th century</li>
 		<li>Hand cursor image from charm by <a href="https://licensedtocharm.com/products/frida-kahlo-silver-pointing-hand-charm">Licensed to Charm</a></li>

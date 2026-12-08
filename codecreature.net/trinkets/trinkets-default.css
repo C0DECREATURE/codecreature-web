@@ -34,7 +34,7 @@ body.defaultCursor {
 
 img { user-select: none; }
 main img, #credit-button, .navbutton { position: absolute; }
-nav img, main img, #credit-button, .navbutton, #credits { filter: var(--shadow); }
+nav img, main img, #credit-button, .navbutton, [popover].framed { filter: var(--shadow); }
 
 nav {
 	position: relative;
@@ -139,22 +139,24 @@ nav {
 	color: var(--text);
 	background: none;
 }
-#credits {
+[popover].framed {
 	max-height: 95vh;
 	max-width: min(881px,min(44em,95vw));
 	aspect-ratio: .77;
+	overflow: visible;
 }
-#credits:after {
+[popover].framed:after {
 	content: '';
 	display: block;
 	position: absolute;
 	top: 0; left: 0;
 	width: 100%; height: 100%;
 	background-image: url('images/gold_frame.png');
+	background-repeat: no-repeat;
 	background-size: 100%;
 	pointer-events: none;
 }
-#credits .wrapper {
+[popover].framed .wrapper {
 	width: 66.5%; height: 73.5%;
 	aspect-ratio: .7;
 	margin: 17% auto;
@@ -163,16 +165,16 @@ nav {
 	box-shadow: inset 3px 8px 5px #21120c99;
 	background: #e4d1ac; /* DEBUG - can't use var(--paper-color) because popover is above sepia overlay */
 }
-#credits ul { margin: 0; }
-#credits a, #credits button { font-style: italic; font-weight: bold; color: var(--link-text); }
-#credits a:hover, #credits button:hover { color: var(--link-hover); }
+[popover].framed ul { margin: 0; }
+[popover].framed a, [popover].framed button { font-style: italic; font-weight: bold; color: var(--link-text); }
+[popover].framed a:hover, [popover].framed button:hover { color: var(--link-hover); }
 [popover] .wrapper {
 	padding: 1.5em 1em;
 }
 [popover] .wrapper :first-child { margin-top: 0; }
 [popover] h4 { margin-bottom: 0; }
 [popover] h2 { font-size: 2.25em; font-family: 'Victorian Parlor', serif; margin-bottom: 0; }
-#credits .close { font-size: 1.75em; font-family: 'Victorian Parlor', serif; }
+[popover].framed .close { font-size: 1.75em; font-family: 'Victorian Parlor', serif; }
 
 main {
 	position: relative;
@@ -229,12 +231,13 @@ main {
 /* containers with clip path interaction area */
 .clipped {
 	pointer-events: none;
-	&:after {
+	&:after, .clip-area {
 		pointer-events: initial;
-		content: '';
 		display: block; position: absolute; top: 0; left: 0;
 		width: 100%; height: 100%;
 	}
+	&:not(:has(.clip-area)):after { content: ''; }
+	
 	img:not(.hover-hide) { position: relative; }
 }
 

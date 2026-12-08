@@ -4,7 +4,6 @@ dragElement(document.getElementById("drag-wrapper"));
 
 /* whether the page can currently be dragged */
 let pageDraggable = true;
-console.log(pageDraggable);
 
 function dragElement(elmnt) {
 	
