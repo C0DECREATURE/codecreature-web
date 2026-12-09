@@ -471,6 +471,7 @@ body.iSpy.defaultCursor {
 	100% { filter: var(--highlight); }
 }
 
+#credits .credit-section { scroll-margin-top: 20px; }
 #credits .credit-line, #credits .toc, #credits .credit-section {
 	border-bottom: 1px #a78b6a solid;
 }
