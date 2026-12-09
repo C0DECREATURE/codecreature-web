@@ -452,7 +452,7 @@
 				
 				<img class="passthrough" src="images/hedgehog_shaker.png" alt="" style="left: 1445px; top: 1795px;">
 				<img src="images/green_orb.png" alt="" style="left: 1865px; top: 1511px;">
-				<img src="images/fat_caterpillar.png" alt="" style="rotate: 10deg; left: 1865px; top: 1813px;">
+				<img class="findable" data-findable-type="humanimal" src="images/fat_caterpillar.png" alt="" style="rotate: 10deg; left: 1865px; top: 1813px;">
 				
 				<img src="images/ornate_ship_chain.png" alt="" style="z-index: -1; left: 1720px; top: 1390px; scale: .800;">
 				<div id="ship" class="interactive" style="left: 1540px; top: 1636px; scale: .800;">
