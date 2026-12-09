@@ -255,7 +255,15 @@
 				<img src="images/thorn_hand.png" class="passthrough" alt="" style="left: 817px; top: 149px;">
 				<img src="images/toad_freak.png" class="findable" data-findable-type="humanimal" alt="" style="left: 855px; top: 539px; border-radius: 45%;">
 				<img src="images/kill_that_fly.png" alt="" style="left: 675px; top: 780px;">
-				<img src="images/unicorn_shield.png" alt="" style="left: 648px; top: 149px;">
+				
+				<div class="container" style="left: 648px; top: 149px;">
+					<img src="images/unicorn_shield.png" alt="">
+					<div class="findable container clipped" data-findable-type="crown">
+						<img src="images/unicorn_shield_crown.png" alt="">
+						<div class="clip-area" style="width: 72px; height: 43px; left: 82px; top: -5px;"></div>
+					</div>
+				</div>
+				
 				<img src="images/medieval_harpy.png" class="findable" data-findable-type="humanimal" alt="" style="left: 1395px; top: 39px;">
 				<img src="images/felt_cat.png" alt="" style="left: 1489px; top: 120px;">
 				<img src="images/magnus_spider.png" alt="" style="left: 1638px; top: -98px; rotate: 16deg; scale: 0.800;">
@@ -576,7 +584,7 @@
 				</script>
 				
 				<!-- TOP EDGE -->
-				<img src="images/tall_tapestries.png" alt="" style="left: 758px; top: -122px;">
+				<img class="passthrough" src="images/tall_tapestries.png" alt="" style="left: 758px; top: -122px;">
 			</div>
 		</div></main>
 	</body>
