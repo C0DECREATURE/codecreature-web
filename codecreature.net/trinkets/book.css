@@ -27,6 +27,7 @@ body {
 
 .book .front, .book .back { top: 4px; }
 .book .page { top: 3px; }
+.book .page img { position: relative; }
 
 .book img { height: 100%; }
 .book .front img, .book .back img {

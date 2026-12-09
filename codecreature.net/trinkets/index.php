@@ -23,9 +23,9 @@
 		<script src="/codefiles/page-settings.min.js?fileversion=20261004"></script>
 		
 		<!--this page's stylesheets-->
-		<link href="trinkets-default.css?fileversion=20261208" rel="stylesheet" type="text/css" media="all">
-		<link href="my-stuff.css?fileversion=202612082" rel="stylesheet" type="text/css" media="all">
-		<link href="book.css?fileversion=20261004" rel="stylesheet" type="text/css" media="all">
+		<link href="trinkets-default.css?fileversion=202612083" rel="stylesheet" type="text/css" media="all">
+		<link href="my-stuff.css?fileversion=202612083" rel="stylesheet" type="text/css" media="all">
+		<link href="book.css?fileversion=202612083" rel="stylesheet" type="text/css" media="all">
 		<!-- this page's scripts -->
 		<script src="magnifying-glass.js?fileversion=20261004"></script>
 		<script src="loading.js?fileversion=20261004"></script>
@@ -353,13 +353,18 @@
 				<img src="images/kind_to_animals.png" alt="" style="left: -30px; top: 804px; scale: .800;">
 				
 				<!-- LOBSTER BOX -->
-				<div id="lobster-box" style="left: -517px; top: 1249px; scale: .800;">
+				<div id="lobster-box" class="container" style="left: -569px; top: 1150px; scale: .800;">
+					<img src="images/lobster_box_back.png" alt="">
+					<div class="contents"><div class="popup">
+						<img src="images/lobster_brooch.png" alt="" style="left: 117px; top: 274px; scale: .800; rotate: -54deg;">
+					</div></div>
 					<img src="images/lobster_box.png" alt="">
 					<button class="top">
 						<div class="interactive-area"></div>
 						<img src="images/lobster_box_top.png" alt="">
 					</button>
 				</div>
+				<img src="images/whale_bone.png" alt="" style="left: -315px; top: 1631px; rotate: 12deg; scale: .800;">
 				
 				<!----------------- BOTTOM LEFT ------------------>
 				
@@ -416,6 +421,7 @@
 				
 				<!----------------- BOTTOM CENTER ------------------>
 				<img src="images/bug_paper_dolls.png" alt="" style="left: 992px; top: 1900px;">
+				<img src="images/knotwork_cats.png" alt="" style="left: 1045px; top: 1998px; scale: .800;">
 				
 				<!----------------- BOTTOM RIGHT ------------------>
 				<!-- GOLD RECTANGLE WINDOW -->

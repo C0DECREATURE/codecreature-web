@@ -7,6 +7,8 @@
 
 body {
 	background: #593824;
+	font-family: 'Hultog', serif;
+	font-size: 18px;
 }
 body:before {
 	content: '';
@@ -363,7 +365,7 @@ body:before {
 #iron-owl img:not(:first-child) { position: absolute; top: 0; left: 0; }
 
 #lobster-box { position: absolute; pointer-events: none; }
-#lobster-box .top, #lobster-box .top .interactive-area {
+#lobster-box > :not(:first-child), #lobster-box .top .interactive-area, #lobster-box .contents .popup {
 	position: absolute;
 	top: 0; left: 0;
 }
@@ -376,8 +378,23 @@ body:before {
 	width: 100%; height: 100%;
 	clip-path: polygon(70% 23%, 80% 43%, 45% 85%, 27% 81%, 43% 42%);
 }
-#lobster-box .top:has(.interactive-area:hover) img, #lobster-box .top:focus-visible img {
+#lobster-box .top:hover img, #lobster-box .top:focus-visible img {
 	transform: translate(-20%, -20%);
+}
+#lobster-box .contents, #lobster-box .contents .popup {
+	width: 100%; height: 100%;
+}
+#lobster-box .contents {
+	clip-path: polygon(40% 85%, 34% 77.5%, 0% 85%, 0% 0%, 100% 0%, 100% 38%, 76% 39.5%, 71% 50%);
+	overflow: hidden;
+}
+#lobster-box .contents .popup {
+	transform: translate(2%, 3%);
+	transition: transform .5s;
+}
+#lobster-box:has(.top:hover) .contents .popup {
+	transform: translate(0%);
+	transition: transform .8s;
 }
 
 body.iSpy:not(.defaultCursor) {
@@ -406,7 +423,7 @@ body.iSpy.defaultCursor {
 	background-image: url('images/note_paper.png');
 	background-size: 100% auto;
 	background-repeat: no-repeat;
-	width: min(17em,100%);
+	width: min(16em,100%);
 	box-sizing: border-box;
 	filter: var(--shadow);
 	transform: translateY(-100%);
@@ -415,8 +432,6 @@ body.iSpy.defaultCursor {
 #findables .details.closed { transform: translateY(0%); }
 #findables .details > .wrapper {
 	padding: 1.7em 1.25em 1em 2.4em;
-	font-family: 'Hultog', serif;
-	font-size: 18px;
 }
 #findables .details .emoji {
 	display: inline-block;
@@ -455,3 +470,25 @@ body.iSpy.defaultCursor {
 	50% { filter: drop-shadow(0px 0px 2px var(--paper-color)); }
 	100% { filter: var(--highlight); }
 }
+
+#credits .credit-line, #credits .toc, #credits .credit-section {
+	border-bottom: 1px #a78b6a solid;
+}
+#credits .credit-line:last-child { border-bottom: none; }
+#credits .toc a {
+	display: block;
+}
+#credits .credit-line {
+	display: flex;
+	flex-wrap: wrap;
+	gap: .5em;
+	padding: .5em;
+}
+#credits .credit-line .img-wrapper { width: 80px; display: grid; place-items: center; }
+#credits .credit-line .img-wrapper img { max-width: 100%; max-height: 80px; }
+#credits .credit-line p {
+	width: min(100%,12em);
+	flex-grow: 1;
+	margin: 0;
+}
+#credits .credit-line .name { font-weight: bold; }
