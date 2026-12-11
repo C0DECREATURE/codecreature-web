@@ -26,10 +26,10 @@
 		<link href="trinkets-default.css?fileversion=20261211" rel="stylesheet" type="text/css" media="all">
 		<link href="my-stuff.css?fileversion=20261211" rel="stylesheet" type="text/css" media="all">
 		<link href="book.css?fileversion=202612083" rel="stylesheet" type="text/css" media="all">
-		<link href="background.css?fileversion=202612112" rel="stylesheet" type="text/css" media="all">
+		<link href="background.css?fileversion=202612112" rel="preload" type="text/css" media="all">
 		<!-- this page's scripts -->
 		<script src="magnifying-glass.js?fileversion=20261004"></script>
-		<script src="loading.js?fileversion=20261004"></script>
+		<script src="loading.js?fileversion=20261211"></script>
 		
 		<!-- preload font for loading screen -->
 		<link rel="preload" href="/fonts/VictorianParlor/VictorianParlor.ttf" type="font/ttf" as="font" crossorigin>
@@ -41,7 +41,12 @@
 		
 		<base target="_blank"><!-- open links in new tab unless otherwise specified -->
 		
-		<nav>
+		<div id="load-screen"><div class="wrapper">
+			<img src="images/waiting_room.png" alt="">
+			<br>Loading<span class="loading-dots"></span>
+		</div></div>
+		
+		<nav id="nav" class="open-on-load">
 			<p class="sr-only">Sorry, this page is not screen reader friendly!</p>
 			<a href="/" target="_self" class="navbutton home glow-focus">
 				<div class="paper-popout"><span>Home</span></div>
@@ -53,104 +58,100 @@
 					<img src="images/gear.png" alt="settings">
 				</button>
 			</div>
-		</nav>
 			
-		<div id="load-screen"><div class="wrapper">
-			<img src="images/waiting_room.png" alt="">
-			<br>Loading...
-		</div></div>
-		
-		<div id="findables">
-			<button class="navbutton" onclick="
-			document.getElementById('findables').querySelector('.details').classList.toggle('closed');
-			findables.startISpy();
-			">
-				<div class="paper-popout"><span>I Spy</span></div>
-				<img class="icon" src="images/magnifying_glass_charm.png" alt="I Spy">
-			</button>
-			<div class="details closed"><div class="wrapper">
-				Find and click these objects! Undiscovered items show a <img src="/graphix/cursors/victorian_magnifier.png" alt="" class="emoji"> magnifying glass cursor when hovered over.
-				<ol id="findables-list"></ol>
-				<button onclick="body.classList.toggle('highlight-findables');">highlight missing</button>
-				<button onclick="this.closest('.details').classList.add('closed')">close</button>
-			</div></div>
-			<div popover id="findables-certificate" class="framed landscape"><div class="wrapper">
-				You completed I Spy!
-			</div></div>
-			<script>
-				// uncomment below line to show certificate immediately
-				// document.getElementById('findables-certificate').showPopover();
-				
-				let findables = {
-					iSpy: false, // whether I Spy mode has been started
-					displayNames: {
-						"bug": "Things with Bugs",
-						"moon": "Crescent Moons",
-						"key": "Keys",
-						"humanimal": "Human-Faced Animals",
-						"crown": "Crowns",
-					},
-					total: {},
-					foundCount: {},
-					found: (el)=>{
-						if (el.dataset.found != "true") {
-							let type = el.dataset.findableType;
-							el.dataset.found = "true";
-							findables.foundCount[type] += 1;
-							let listEntry = document.getElementById('findable-'+type);
-							listEntry.querySelector('.count').innerHTML = findables.foundCount[type];
-							// if all findables of this type have been found
-							if (findables.foundCount[type] == findables.total[type]) {
-								// style the list entry
-								listEntry.classList.add('done');
-								// check if all findables of ALL types have been found
-								let foundAll = true;
-								for (const [key, value] of Object.entries(findables.total)) {
-									if (findables.foundCount[key] != value) {
-										foundAll = false;
-										break;
+			<!-- I spy menu -->
+			<div id="findables">
+				<button class="navbutton" onclick="
+				document.getElementById('findables').querySelector('.details').classList.toggle('closed');
+				findables.startISpy();
+				">
+					<div class="paper-popout"><span>I Spy</span></div>
+					<img class="icon" src="images/magnifying_glass_charm.png" alt="I Spy">
+				</button>
+				<div class="details closed"><div class="wrapper">
+					Find and click these objects! Undiscovered items show a <img src="/graphix/cursors/victorian_magnifier.png" alt="" class="emoji"> magnifying glass cursor when hovered over.
+					<ol id="findables-list"></ol>
+					<button onclick="body.classList.toggle('highlight-findables');">highlight missing</button>
+					<button onclick="this.closest('.details').classList.add('closed')">close</button>
+				</div></div>
+				<div popover id="findables-certificate" class="framed landscape"><div class="wrapper">
+					You completed I Spy!
+				</div></div>
+				<script>
+					// uncomment below line to show certificate immediately
+					// document.getElementById('findables-certificate').showPopover();
+					
+					let findables = {
+						iSpy: false, // whether I Spy mode has been started
+						displayNames: {
+							"bug": "Things with Bugs",
+							"moon": "Crescent Moons",
+							"key": "Keys",
+							"humanimal": "Human-Faced Animals",
+							"crown": "Crowns",
+						},
+						total: {},
+						foundCount: {},
+						found: (el)=>{
+							if (el.dataset.found != "true") {
+								let type = el.dataset.findableType;
+								el.dataset.found = "true";
+								findables.foundCount[type] += 1;
+								let listEntry = document.getElementById('findable-'+type);
+								listEntry.querySelector('.count').innerHTML = findables.foundCount[type];
+								// if all findables of this type have been found
+								if (findables.foundCount[type] == findables.total[type]) {
+									// style the list entry
+									listEntry.classList.add('done');
+									// check if all findables of ALL types have been found
+									let foundAll = true;
+									for (const [key, value] of Object.entries(findables.total)) {
+										if (findables.foundCount[key] != value) {
+											foundAll = false;
+											break;
+										}
 									}
+									if (foundAll) { console.log("I Spy game complete!"); }
 								}
-								if (foundAll) { console.log("I Spy game complete!"); }
 							}
-						}
-					},
-					startISpy: ()=>{
-						document.body.classList.add("iSpy");
-						findables.iSpy = true;
-					},
-					initElements: ()=>{
-						let fEls = document.getElementsByClassName('findable');
-						for (let i = 0; i < fEls.length; i++) {
-							fEls[i].dataset.found = "false";
-							fEls[i].addEventListener("click",(e)=>{
-								if (findables.iSpy && fEls[i].dataset.found != "true") {
-									e.preventDefault();
-									findables.found(fEls[i]);
-								}
-							});
-							let type = fEls[i].dataset.findableType;
-							if (typeof(findables.total[type]) == "undefined") findables.total[type] = 1;
-							else findables.total[type] += 1;
-						};
-						for (const [key, value] of Object.entries(findables.total)) {
-							// set found count of findable to zero
-							findables.foundCount[key] = 0;
-							// create a counter display for the findable type
-							let counterEl = document.createElement("li");
-							counterEl.id = "findable-"+key;
-							let name = typeof(findables.displayNames[key]) == "undefined" ? key : findables.displayNames[key];
-							counterEl.innerHTML = `<span class="name">${name}:</span> <span class="count">0</span>/${value}`;
-							document.getElementById("findables-list").appendChild(counterEl);
-						}
-					},
-				};
-			</script>
-		</div>
+						},
+						startISpy: ()=>{
+							document.body.classList.add("iSpy");
+							findables.iSpy = true;
+						},
+						initElements: ()=>{
+							let fEls = document.getElementsByClassName('findable');
+							for (let i = 0; i < fEls.length; i++) {
+								fEls[i].dataset.found = "false";
+								fEls[i].addEventListener("click",(e)=>{
+									if (findables.iSpy && fEls[i].dataset.found != "true") {
+										e.preventDefault();
+										findables.found(fEls[i]);
+									}
+								});
+								let type = fEls[i].dataset.findableType;
+								if (typeof(findables.total[type]) == "undefined") findables.total[type] = 1;
+								else findables.total[type] += 1;
+							};
+							for (const [key, value] of Object.entries(findables.total)) {
+								// set found count of findable to zero
+								findables.foundCount[key] = 0;
+								// create a counter display for the findable type
+								let counterEl = document.createElement("li");
+								counterEl.id = "findable-"+key;
+								let name = typeof(findables.displayNames[key]) == "undefined" ? key : findables.displayNames[key];
+								counterEl.innerHTML = `<span class="name">${name}:</span> <span class="count">0</span>/${value}`;
+								document.getElementById("findables-list").appendChild(counterEl);
+							}
+						},
+					};
+				</script>
+			</div>
+		</nav>
 		
 		<?php include "credits.php"; ?>
 		
-		<main><div id="drag-wrapper" class="hidden"> <!-- hidden until images load -->
+		<main><div id="drag-wrapper" class="open-on-load"> <!-- hidden until images load -->
 			<img id="top-left-marker" class="corner" src="images/corner.png" alt="">
 			<img id="top-right-marker" class="corner" src="images/corner.png" alt="">
 			<img id="bottom-left-marker" class="corner" src="images/corner.png" alt="">

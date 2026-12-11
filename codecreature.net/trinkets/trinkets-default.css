@@ -241,6 +241,7 @@ main {
 	img:not(.hover-hide) { position: relative; }
 }
 
+.open-on-load { display: none; }
 #load-screen {
 	width: 100%;
 	height: 100%;
@@ -257,3 +258,19 @@ main {
 	filter: var(--shadow);
 }
 #load-screen > .wrapper img { max-width: 90vw; }
+#load-screen .loading-dots:after {
+	content: '...';
+	display: inline-block;
+	width: .4em;
+	padding-left: .04em;
+	letter-spacing: .04em;
+	text-align: left;
+	animation: loading-dots 2s linear infinite;
+}
+
+@keyframes loading-dots {
+	0% { content: '.'; }
+	33% { content: '..'; }
+	67% { content: '...'; }
+	100% { content: '.'; }
+}
