@@ -26,7 +26,7 @@
 		<link href="trinkets-default.css?fileversion=20261211" rel="stylesheet" type="text/css" media="all">
 		<link href="my-stuff.css?fileversion=20261211" rel="stylesheet" type="text/css" media="all">
 		<link href="book.css?fileversion=202612083" rel="stylesheet" type="text/css" media="all">
-		<link href="background.css?fileversion=202612112" rel="preload" type="text/css" media="all">
+		<link href="background.css?fileversion=202612112" rel="preload" type="text/css" as="style" onload="this.rel='stylesheet'">
 		<!-- this page's scripts -->
 		<script src="magnifying-glass.js?fileversion=20261004"></script>
 		<script src="loading.js?fileversion=20261211"></script>
