@@ -18,8 +18,6 @@
 		<link href="/codefiles/required.css?fileversion=20261004" rel="stylesheet" type="text/css"></link>
 		
 		<script>fonts.load('Victorian Parlor','Paint Hand','Hultog');</script>
-		<!-- preload font for loading screen -->
-		<link rel="preload" href="/fonts/VictorianParlor/VictorianParlor.ttf" type="font/ttf" as="font" crossorigin>
 		
 		<!-- page settings -->
 		<script src="/codefiles/page-settings.min.js?fileversion=20261004"></script>
@@ -32,6 +30,9 @@
 		<!-- this page's scripts -->
 		<script src="magnifying-glass.js?fileversion=20261004"></script>
 		<script src="loading.js?fileversion=20261004"></script>
+		
+		<!-- preload font for loading screen -->
+		<link rel="preload" href="/fonts/VictorianParlor/VictorianParlor.ttf" type="font/ttf" as="font" crossorigin>
 	</head>
 	
 	<!-----------BODY------------------->
