@@ -122,6 +122,7 @@ function loadFont(name) {
 	css.rel = 'stylesheet';
 	css.type = 'text/css';
 	css.href = '/fonts/' + name + '/stylesheet.css';
+	css.rel = 'preload';
 	document.querySelector('HEAD').appendChild(css);
 }
 

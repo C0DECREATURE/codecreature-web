@@ -17,18 +17,19 @@
 		<!-- universal base css -->
 		<link href="/codefiles/required.css?fileversion=20261004" rel="stylesheet" type="text/css"></link>
 		
-		<script>fonts.load('Victorian Parlor','Paint Hand');</script>
+		<script>fonts.load('Victorian Parlor','Paint Hand','Hultog');</script>
 		
 		<!-- page settings -->
 		<script src="/codefiles/page-settings.min.js?fileversion=20261004"></script>
 		
 		<!--this page's stylesheets-->
-		<link href="trinkets-default.css?fileversion=202612083" rel="stylesheet" type="text/css" media="all">
-		<link href="my-stuff.css?fileversion=202612083" rel="stylesheet" type="text/css" media="all">
+		<link rel="preload" href="trinkets-default.css?fileversion=202612083" rel="stylesheet" type="text/css" media="all">
+		<link href="my-stuff.css?fileversion=20261211" rel="stylesheet" type="text/css" media="all">
 		<link href="book.css?fileversion=202612083" rel="stylesheet" type="text/css" media="all">
 		<!-- this page's scripts -->
 		<script src="magnifying-glass.js?fileversion=20261004"></script>
 		<script src="loading.js?fileversion=20261004"></script>
+		<link rel="preload" href="background.css?fileversion=20261211" rel="stylesheet" type="text/css" media="all">
 	</head>
 	
 	<!-----------BODY------------------->
