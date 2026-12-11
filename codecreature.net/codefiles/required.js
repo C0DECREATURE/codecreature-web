@@ -119,8 +119,7 @@ function loadFont(name) {
 	name = name.replaceAll(' ','');
 	// add the font style sheet to the document that loaded this
 	let css = document.createElement('link');
-	css.rel = 'preload';
-	css.as = 'font';
+	css.rel = 'stylesheet';
 	css.type = 'text/css';
 	css.href = '/fonts/' + name + '/stylesheet.css';
 	document.querySelector('HEAD').appendChild(css);

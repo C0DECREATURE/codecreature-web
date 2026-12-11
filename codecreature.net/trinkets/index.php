@@ -18,14 +18,17 @@
 		<link href="/codefiles/required.css?fileversion=20261004" rel="stylesheet" type="text/css"></link>
 		
 		<script>fonts.load('Victorian Parlor','Paint Hand','Hultog');</script>
+		<!-- preload font for loading screen -->
+		<link rel="preload" href="VictorianParlor.ttf" type="font/ttf" as="font">
 		
 		<!-- page settings -->
 		<script src="/codefiles/page-settings.min.js?fileversion=20261004"></script>
 		
 		<!--this page's stylesheets-->
-		<link href="trinkets-default.css?fileversion=202612083" rel="stylesheet" type="text/css" media="all">
-		<link href="my-stuff.css?fileversion=202612083" rel="stylesheet" type="text/css" media="all">
+		<link href="trinkets-default.css?fileversion=20261211" rel="stylesheet" type="text/css" media="all">
+		<link href="my-stuff.css?fileversion=20261211" rel="stylesheet" type="text/css" media="all">
 		<link href="book.css?fileversion=202612083" rel="stylesheet" type="text/css" media="all">
+		<link href="background.css?fileversion=202612112" rel="stylesheet" type="text/css" media="all">
 		<!-- this page's scripts -->
 		<script src="magnifying-glass.js?fileversion=20261004"></script>
 		<script src="loading.js?fileversion=20261004"></script>
