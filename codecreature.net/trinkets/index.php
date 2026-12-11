@@ -371,7 +371,7 @@
 					<div class="contents"><div class="popup">
 						<img src="images/lobster_brooch.png" alt="" style="left: 117px; top: 274px; scale: .800; rotate: -54deg;">
 					</div></div>
-					<img src="images/lobster_box.png" alt="">
+					<img src="images/lobster_box.png?fileversion=20261211" alt="">
 					<button class="top">
 						<div class="interactive-area"></div>
 						<img src="images/lobster_box_top.png" alt="">
