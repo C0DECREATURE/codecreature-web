@@ -1191,6 +1191,8 @@
 						data-credit="https://cairovercoat.tumblr.com/"
 						data-credit-label="cairovercoat"
 						data-caption="more colors <a href='https://cairovercoat.tumblr.com/post/42528999801'>here</a>"></div>
+					<div class="bg-image"><img src="/graphix/bg/black_fern_ribbon.png" alt=""
+						data-caption="made by me, original ribbon image from <a href='https://www.etsy.com/listing/1840089698/embroidered-4-inch-velvet-decorative?show_sold_out_detail=1&ref=nla_listing_details'>TrimmingsByFabriHome</a> on Etsy"></div>
 				</div>
 			</section>
 			<!-- end of backgrounds -->
