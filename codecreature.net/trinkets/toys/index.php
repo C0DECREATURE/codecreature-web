@@ -23,11 +23,11 @@
 		<script src="/codefiles/page-settings.min.js?fileversion=20261010"></script>
 		
 		<!--this page's stylesheets-->
-		<link href="../trinkets-default.css?fileversion=20261010" rel="stylesheet" type="text/css" media="all">
-		<link href="style.css?fileversion=20261010" rel="stylesheet" type="text/css" media="all">
+		<link href="../trinkets-default.css?fileversion=20261212" rel="stylesheet" type="text/css" media="all">
+		<link href="style.css?fileversion=20261212" rel="stylesheet" type="text/css" media="all">
 		<link href="aquarium.css?fileversion=20261010" rel="stylesheet" type="text/css" media="all">
 		<!-- this page's scripts -->
-		<script src="../loading.js?fileversion=20261010"></script>
+		<script src="../loading.js?fileversion=20261212"></script>
 	</head>
 	
 	<!-----------BODY------------------->
@@ -36,7 +36,7 @@
 		
 		<base target="_blank"><!-- open links in new tab unless otherwise specified -->
 		
-		<nav>
+		<nav class="open-on-load">
 			<p class="sr-only">Sorry, this page is not screen reader friendly!</p>
 			<a href="/" target="_self" class="navbutton home glow-focus">
 				<div class="paper-popout"><span>Home</span></div>
@@ -55,7 +55,7 @@
 			<br>Loading...
 		</div></div>
 		
-		<main><div id="drag-wrapper" class="hidden"> <!-- hidden until images load -->
+		<main><div id="drag-wrapper" class="open-on-load"> <!-- hidden until images load -->
 			<img id="top-left-marker" class="corner" src="images/corner.png" alt="">
 			<img id="top-right-marker" class="corner" src="images/corner.png" alt="">
 			<img id="bottom-left-marker" class="corner" src="images/corner.png" alt="">

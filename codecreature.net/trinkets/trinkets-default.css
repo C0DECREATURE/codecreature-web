@@ -4,7 +4,8 @@
 	--text: #47341a;
 	--link-text: #32556a;
 	--link-hover: #131745;
-	--shadow: drop-shadow(4px 4px 3px #21120c88);
+	--shadow-color: #21120c88;
+	--shadow: drop-shadow(4px 4px 3px var(--shadow-color));
 	--paper-color: #dfd4ac;
 	--cursor: url("/graphix/cursors/victorian_arrow.png"), auto;
 	--cursor-pointer: url("/graphix/cursors/victorian_hand.png"), pointer;

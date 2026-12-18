@@ -23,13 +23,13 @@
 		<script src="/codefiles/page-settings.min.js?fileversion=20261004"></script>
 		
 		<!--this page's stylesheets-->
-		<link href="trinkets-default.css?fileversion=20261211" rel="stylesheet" type="text/css" media="all">
-		<link href="my-stuff.css?fileversion=20261211" rel="stylesheet" type="text/css" media="all">
+		<link href="trinkets-default.css?fileversion=20261212" rel="stylesheet" type="text/css" media="all">
+		<link href="my-stuff.css?fileversion=20261212" rel="stylesheet" type="text/css" media="all">
 		<link href="book.css?fileversion=202612083" rel="stylesheet" type="text/css" media="all">
 		<link href="background.css?fileversion=202612112" rel="preload" type="text/css" as="style" onload="this.rel='stylesheet'">
 		<!-- this page's scripts -->
-		<script src="magnifying-glass.js?fileversion=20261004"></script>
-		<script src="loading.js?fileversion=20261211"></script>
+		<script src="magnifying-glass.js?fileversion=20261212"></script>
+		<script src="loading.js?fileversion=20261212"></script>
 		
 		<!-- preload font for loading screen -->
 		<link rel="preload" href="/fonts/VictorianParlor/VictorianParlor.ttf" type="font/ttf" as="font" crossorigin>
@@ -222,18 +222,35 @@
 					</script>
 				</div></div>
 				
-				<img src="images/louis_wain.png" alt="" style="left: 1923px; top: 300px; rotate: -60deg;">
-				<img src="images/scenery_clouds.png" alt="" style="left: 1500px; top: 1642px;">
+				<img src="images/louis_wain.png" alt="" style="left: 1993px; top: 106px; rotate: -60deg;">
+				<img src="images/scenery_clouds.png" alt="" style="left: 1490px; top: 1642px;">
 				
 				<!-- BACK LAYER TAPESTRIES -->
 				<img src="images/tapestry_floral_green.png" alt="" style="rotate: 5deg; left: 27px; top: 635px;">
 				<img src="images/tapestry_floral_red.png" alt="" style="rotate: -4deg; left: 1393px; top: 580px;">
 				<img src="images/tapestry_lady_unicorn.png" alt="" style="rotate: 24deg; left: -612px; top: 1417px;">
+				<img src="images/tapestry_thistle.png" alt="" style="left: 224px; top: 1599px; scale: .800">
+				
+				<!-- bottom center ribbon -->
+				<div class="vertical-ribbon" style="left: 828px; top: 1982px; height: 800px; width: 90px; rotate: 90deg;"></div>
+				
+				<img src="images/tapestry_rabbits.png" alt="" style="rotate: 5deg; left: 1132px; top: 1934px; rotate: -8deg; scale: .800;">
 				<img src="images/crochet_star.png" alt="" style="rotate: -8deg; left: -700px; top: -290px;">
 				
-				<img src="images/beetle_cage.png" alt="" style="left: 786px; top: 1342px;">
+				
+				
+				<div class="container" style="left: 500px; top: 1447px; rotate: -11deg; scale: .800;">
+					<img src="images/koi_charm_back.png" alt="">
+					<img class="swing-animate" src="images/koi_charm_tail.png" alt=""
+						style="top: 0; left: 0; transform-origin: 47% 34%;
+						clip-path: polygon(61% 100%, 0% 100%, 1% 75%, 61% 0%, 100% 33%, 100% 51%, 63% 58%);">
+					<img src="images/koi_charm_front.png" alt="" style="top: 0; left: 0; pointer-events: none;">
+				</div>
+				
+				<img src="images/beetle_cage.png" alt="" style="left: 786px; top: 1326px;">
 				<img id="tarot-fool" class="interactive" src="images/tarot_fool.png" alt="" style="rotate: -38deg; left: 1017px; top: 1413px; width: 192px;">
-				<img src="images/koi_charm.png" alt="" style="rotate: -10deg; left: 523px; top: 1470px;">
+				
+				<img class="findable" data-findable-type="key" src="images/key_star.png" alt="" style="rotate: -50deg; left: 732px; top: 1323px; scale:.800;">
 				
 				<div id="shadow-box" class="img-magnifier-container" style="width: 457px; height: 1041px;">
 					<img id="shadow-box-img" src="images/shadow_box.png" alt="" style="width: 100%;">
@@ -252,22 +269,18 @@
 					<img src="images/sun_window.png" alt="">
 				</div></div>
 				
-				<img id="bug-pearls" class="clipped container" src="images/bug_pearls.png" alt="" style="top: 594px; left: 461px;">
-				
 				<img src="images/fish_fossil.png" alt="" style="rotate: 18deg; left: 532px; top: -125px; scale: 0.800;">
-				<img src="images/leg_plan_of_the_baby.png" alt="" style="rotate: -8deg; left: 327px; top: 338px;">
 				<img src="images/ant_hill.png" alt="" style="rotate: 3deg; left: 1129px; top: 61px;">
 				<img src="images/thorn_hand.png" class="passthrough" alt="" style="left: 817px; top: 149px;">
 				<img src="images/toad_freak.png" class="findable" data-findable-type="humanimal" alt="" style="left: 855px; top: 539px; border-radius: 45%;">
 				<img src="images/kill_that_fly.png" alt="" style="left: 675px; top: 780px;">
 				
-				<div class="container" style="left: 648px; top: 149px;">
-					<img src="images/unicorn_shield.png" alt="">
-					<div class="findable container clipped" data-findable-type="crown">
-						<img src="images/unicorn_shield_crown.png" alt="">
-						<div class="clip-area" style="width: 72px; height: 43px; left: 82px; top: -5px;"></div>
-					</div>
-				</div>
+				<img src="images/centiworm.png" alt="" style="left: 799px; top: 976px;">
+				<!-- EGG DOLL -->
+				<button id="egg-doll" class="clipped" style="rotate: 15deg; left: 480px; top: 1023px;">
+					<img src="images/egg_doll_blink.png" alt="">
+					<img class="hover-hide" src="images/egg_doll.png" alt="" style="border-radius: 50%;">
+				</button>
 				
 				<img src="images/medieval_harpy.png" class="findable" data-findable-type="humanimal" alt="" style="left: 1395px; top: 39px;">
 				<img src="images/felt_cat.png" alt="" style="left: 1489px; top: 120px;">
@@ -290,8 +303,6 @@
 					<img src="images/cut_worms.png" alt="">
 				</a>
 				
-				<img src="images/night_photo.jpg" alt="" style="rotate: -12deg; left: 1899px; top: 1291px; scale: .800">
-				
 				<div class="container" style="left: -278px; top: 491px; scale:.800;">
 					<img src="images/nebra_disc.png" alt="">
 					<div class="container findable clipped" data-findable-type="moon">
@@ -299,13 +310,33 @@
 						<div class="clip-area" style="width: 91px; height: 177px; left: 255px; top: 106px; rotate: 14deg;"></div>
 					</div>
 				</div>
+				
+				<!-- AREA AROUND INTRO ENVELOPE -->
+				<img id="bug-pearls" class="clipped container" src="images/bug_pearls.png" alt="" style="top: 594px; left: 461px;">
+				<img src="images/leg_plan_of_the_baby.png" alt="" style="rotate: -8deg; left: 327px; top: 338px;">
+				
 				<!-- SMILING FACE CERAMIC HAND -->
+				<img class="findable" data-findable-type="key" src="images/key_bird.png" alt="" style="rotate: -78deg; left: -3px; top: 345px;">
+				
 				<button id="hey-hand" class="clipped interactive container" style="left: 57px; top: 348px; scale: .800;">
 					<img src="images/face_hand_smile.png" alt="">
 					<img class="hover-hide" src="images/face_hand.png" alt="">
 				</button>
 				<img src="images/etoile.png" class="passthrough" alt="" style="left: 11px; top: 510px; rotate: -20deg; scale: .800;">
-				<img class="findable" data-findable-type="key" src="images/key_bird.png" alt="" style="rotate: -78deg; left: -3px; top: 345px;">
+				
+				<div class="container" style="left: 648px; top: 149px;">
+					<img src="images/unicorn_shield.png" alt="">
+					<div class="findable container clipped" data-findable-type="crown">
+						<img src="images/unicorn_shield_crown.png" alt="">
+						<div class="clip-area" style="width: 72px; height: 43px; left: 82px; top: -5px;"></div>
+					</div>
+				</div>
+				<img src="images/bead_red_swirl.png" alt="" style="left: 754px; top: 464px;">
+				<img src="images/lily_perfume.png" alt="" style="left: 808px; top: 364px;">
+				
+				<img src="images/arion_horse.png" alt="" style="left: 176px; top: 627px; rotate: 29deg; scale: .800;">
+				
+				<!-- UPPER LEFT -->
 				
 				<div class="container" style="left: -128px; top: -274px; rotate: 11deg; scale: .800;">
 					<img src="images/secret_teachings_of_all_ages.png" alt="">
@@ -351,9 +382,6 @@
 					<img src="images/moravian_star_frame.png" alt="" style="width:272px;">
 				</div></div>
 				
-				<img src="images/bead_red_swirl.png" alt="" style="left: 754px; top: 464px;">
-				<img class="findable" data-findable-type="key" src="images/key_star.png" alt="" style="rotate: -50deg; left: 732px; top: 1337px; scale:.800;">
-				
 				<!----------------- LEFT SIDE ------------------>
 				<img src="images/shark_egg.png" alt="" style="rotate: -24deg; left: -420px; top: 506px; scale: .800;">
 				<img src="images/shell_charm.png" alt="" style="left: -398px; top: 1259px; scale: .800;">
@@ -388,7 +416,11 @@
 					<img class="hover-show" src="images/tarot_hermit_on.png" alt="">
 				</div>
 				
-				<img src="images/star_goose.png" alt="" style="left: -63px; top: 1307px;">
+				<img src="images/star_goose.png" alt="" style="left: -69px; top: 1307px;">
+				<img src="images/shell_flower.png" alt="" style="left: -329px; top: 1685px; scale: .800;">
+				
+				<!--<img src="images/table.png" alt="" style="left: -377px; top: 2020px; scale: .800;">-->
+				
 				<img src="images/soprano_scream.png" alt="" style="rotate: 19deg; left: 82px; top: 1684px;">
 				<img src="images/swan_bead.png" alt="" style="rotate: 20deg; left: 213px; top: 1645px;">
 				<img src="images/louisville_bottle.png" alt="" style="left: 175px; top: 1795px; scale: .800;">
@@ -420,6 +452,7 @@
 					<div class="front"><img src="images/books/pokemon_cover.png" alt=""></div>
 				</a>
 				
+				<!----------------- BOTTOM CENTER ------------------>
 				
 				<div id="grandfather-clock" class="container" style="left: 175px; top: 1955px; scale: .850;">
 					<?php
@@ -432,11 +465,26 @@
 						rotate: <?php echo ($MoonAgeFraction * 164) + 20; ?>deg">
 				</div>
 				
-				<!----------------- BOTTOM CENTER ------------------>
+				<div class="container" style="left: 60px; top: 2273px; scale: .800;">
+					<img src="images/lion_puppet.png" alt="">
+					<div class="findable container clipped" data-findable-type="crown">
+						<img src="images/lion_puppet_crown.png" alt="">
+						<div class="clip-area" style="width: 66px; height: 70px; top: -7px; left: 70px;"></div>
+					</div>
+				</div>
+				
 				<img src="images/bug_paper_dolls.png" alt="" style="left: 992px; top: 1900px;">
-				<img src="images/knotwork_cats.png" alt="" style="left: 1045px; top: 1998px; scale: .800;">
+				<img src="images/knotwork_cats.png" alt="" style="left: 892px; top: 1998px; scale: .800;">
+				
+				<img class="findable" data-findable-type="moon" src="images/moon_embroidery.png" alt="" style="left: 1073px; top: 2147px; rotate: -7deg; scale: .800;">
+				
+				<img src="images/zsolnay_cat.png" alt="" style="left: 865px; top: 2188px; scale: .800;">
 				
 				<!----------------- BOTTOM RIGHT ------------------>
+				
+				<!-- black fern ribbon -->
+				<div class="vertical-ribbon" style="left: 2124px; top: 442px; height: calc(var(--page-height) * 1.5); width: 90px;"></div>
+				
 				<!-- GOLD RECTANGLE WINDOW -->
 				<div class="wrapper" style="left: 1536px; top: 1239px;"><div class="window window-80">
 					<div class="window-scene"></div>
@@ -455,35 +503,37 @@
 					<img class="hover-hide" src="images/pearl_eye.png" alt="" style="border-radius: 50%;">
 				</button>
 				
+				<img src="images/night_photo.jpg" alt="" style="rotate: -12deg; left: 1899px; top: 1291px; scale: .800">
+				
 				<img class="passthrough" src="images/hedgehog_shaker.png" alt="" style="left: 1445px; top: 1795px;">
 				<img src="images/green_orb.png" alt="" style="left: 1865px; top: 1511px;">
 				<img class="findable" data-findable-type="humanimal" src="images/fat_caterpillar.png" alt="" style="rotate: 10deg; left: 1865px; top: 1813px;">
 				
-				<img src="images/ornate_ship_chain.png" alt="" style="z-index: -1; left: 1720px; top: 1390px; scale: .800;">
-				<div id="ship" class="interactive" style="left: 1540px; top: 1636px; scale: .800;">
-					<img class="passthrough" src="images/ornate_ship.png" alt="">
-				</div>
+				<img class="findable" data-findable-type="moon" src="images/moon_lady.png" alt="" style="left: 1480px; top: 2104px; scale: .800; clip-path: polygon(59% 0%, 76% 0%, 100% 16%, 100% 52%, 64% 100%, 23% 100%, 0% 74%, 0% 63%, 45% 43%);">
 				
-				<img class="findable" data-findable-type="moon" src="images/moon_lady.png" alt="" style="left: 1879px; top: 1757px; scale: .800; clip-path: polygon(59% 0%, 76% 0%, 100% 16%, 100% 52%, 64% 100%, 23% 100%, 0% 74%, 0% 63%, 45% 43%);">
+				<img src="images/ornate_ship_chain.png" alt="" style="z-index: -1; left: 1720px; top: 1390px; scale: .800;">
+				<button id="ship" class="interactive swing-animate" style="left: 1540px; top: 1636px; scale: .800;">
+					<img class="passthrough" src="images/ornate_ship.png" alt="">
+				</button>
 				
 				<!----------------- TOP RIGHT ------------------>
 				<!-- SPOONS STACK -->
-				<button class="spoons interactive container" style="left: 1806px; top: 35px;">
+				<button class="spoons interactive container" style="left: 1779px; top: -5px;">
 					<img src="images/spoon_3.png" alt="">
 					<img src="images/spoon_2.png" alt="">
 					<img src="images/spoon_1.png" alt="">
 				</button>
 				
-				<img src="images/lily_perfume.png" alt="" style="left: 808px; top: 364px;">
-				<img src="images/centiworm.png" alt="" style="left: 799px; top: 976px;">
+				<img src="images/coin_pile.png" alt="" style="left: 1294px; top: -140px; rotate: 25deg; scale: .800">
+				
+				<a id="jack-box" href="toys" target="_self" class="container" style="left: 1904px; top: 220px;">
+					<div class="paper-popout left"><span>Toy Trinkets</span></div>
+					<img class="hover-hide" src="images/jack_box_closed.png" alt="">
+					<img class="hover-show" src="images/jack_box_open.png" alt="" style="pointer-events: none;">
+				</a>
+				<img class="passthrough" src="images/bleeding_heart.png" alt="" style="left: 1829px; top: 300px; scale: .800">
 				
 				<img src="images/green_glass_lanterns.png" alt="" style="left: 1485px; top: -200px; scale: .800;">
-				
-				<!-- EGG DOLL -->
-				<button id="egg-doll" class="clipped" style="rotate: 15deg; left: 480px; top: 1023px;">
-					<img src="images/egg_doll_blink.png" alt="">
-					<img class="hover-hide" src="images/egg_doll.png" alt="" style="border-radius: 50%;">
-				</button>
 				
 				<!-- TINY TOPPERS -->
 				<img src="images/button_ivory.png" style="left: 708px; top: 489px;" alt="">
@@ -493,14 +543,8 @@
 				<img src="images/mirror_blue_sun.png" alt="" style="top: 538px; left: 712px;">
 				<img src="images/mirror_silver_moon.png" class="findable" data-findable-type="moon" alt="" style="top: 975px; left: 634px;">
 				
-				<a id="jack-box" href="toys" target="_self" class="container" style="left: 1966px; top: 499px;">
-					<div class="paper-popout left"><span>Toy Trinkets</span></div>
-					<img class="hover-hide" src="images/jack_box_closed.png" alt="">
-					<img class="hover-show" src="images/jack_box_open.png" alt="" style="pointer-events: none;">
-				</a>
-				
 				<!-- FINGER POT -->
-				<div class="pot" style="left: 666px; top: 1676px;">
+				<div class="pot" style="left: 666px; top: 1575px;">
 					<img class="back" src="images/finger_pot_back.png" alt="">
 					<div class="contents"><div class="content-wrapper">
 						<img src="images/taxidermy_rat.png" alt="">
@@ -508,17 +552,9 @@
 					<button class="front"><img src="images/finger_pot_front.png" alt=""></button>
 				</div>
 				
-				<div class="container" style="left: 547px; top: 1777px; scale: .800;">
-					<img src="images/lion_puppet.png" alt="">
-					<div class="findable container clipped" data-findable-type="crown">
-						<img src="images/lion_puppet_crown.png" alt="">
-						<div class="clip-area" style="width: 66px; height: 70px; top: -7px; left: 70px;"></div>
-					</div>
-				</div>
-				
 				<img src="images/skeleton_gaze.png" alt="" style="left: 1911px; top: 962px;">
 				<img src="images/ivory_ring.png" alt="" style="left: 1739px; top: 1111px;">
-				<img src="images/dark_cicada.png" alt="" style="left: 2016px; top: 804px; rotate: -34deg;">
+				<img src="images/dark_cicada.png" alt="" style="left: 2079px; top: 869px; rotate: -40deg;">
 				
 				<!-- DICE BOX -->
 				<button class="dice-box" style="rotate: -25deg; left: 1523px; top: 1097px; scale: .800;">
@@ -546,13 +582,13 @@
 				
 				<!-- FOLLOWING EYES -->
 				<!-- bottom left eye -->
-				<div class="eye-wrapper" style="rotate: -10deg; left: 292px; top: 1459px; scale: .800;">
+				<div class="eye-wrapper" style="rotate: -10deg; left: 285px; top: 1459px; scale: .800;">
 					<img class="bottom" src="images/eye_bead_bottom.png" alt="">
 					<img class="pupil" src="images/eye_bead_center.png" alt="">
 					<img class="top" src="images/eye_bead_top.png" alt="">
 				</div>
 				<!-- top right eye -->
-				<div class="eye-wrapper" style="rotate:15deg; left: 1940px; top: 135px; scale: .800;">
+				<div class="eye-wrapper" style="rotate: 15deg; left: 1936px; top: -37px; scale: .800;">
 					<img src="images/gem_snake.png" alt="" style="rotate: -8deg; left: -80px; top: 37px;">
 					<img class="bottom" src="images/eye_bead_bottom.png" alt="">
 					<img class="pupil" src="images/eye_bead_center.png" alt="">
@@ -597,6 +633,28 @@
 	
 	<!-- script to update findable counts -->
 	<script>findables.initElements();</script>
+	
+	<!-- script to set up swinging animations -->
+	<script>
+	function swingAnimate(el) {
+		function swing() {
+			if (!el.classList.contains("swing")) {
+				el.classList.add("swing");
+				setTimeout(()=>{ el.classList.remove("swing"); }, 820);
+			}
+		}
+		el.addEventListener("mouseover",swing);
+		el.addEventListener("click",swing);
+		el.addEventListener("touchdown",swing);
+		el.addEventListener("focus",swing);
+	}
+	(()=>{
+		let els = document.getElementsByClassName('swing-animate');
+		for (let i = 0; i < els.length; i++) {
+			swingAnimate(els[i]);
+		}
+	})();
+	</script>
 	
 	<!-- script to enable the dragging movement -->
 	<script src="trinkets-draggable.js?fileversion=20261208"></script>
