@@ -32,7 +32,8 @@
 		<script> $(function(){ $("#right-bar-wrapper").load("/shrines/garfield/right.txt"); }); </script> 
 		
 		<!--this page's stylesheet-->
-		<link href="style.css?fileversion=20260410" rel="stylesheet" type="text/css" media="all">
+		<link href="style.css?fileversion=20261219" rel="stylesheet" type="text/css" media="all">
+		<link href="home.css?fileversion=20261219" rel="stylesheet" type="text/css" media="all">
 		<!--this page's script(s)-->
 		<script src="newspaper.js?fileversion=20260410"></script>
 	</head>
@@ -61,6 +62,12 @@
 				<a id="best-garfield" href="/best-garfield">
 					<img src="images/best_garfield_1980.png" alt="My favorite Garfield is... 1980 Comics! What's yours?">
 				</a>
+				
+				<div id="no-reading">
+					<img class="sign" src="images/no_reading.png">
+					<div class="grass"></div>
+					<a class="aha" href="/garfield/comics/?year=2017&num=328"><div class="wrapper"><img src="images/no_reading_aha.png"></div></a>
+				</div>
 			</div>
 			
 			<div id="right-bar-wrapper" class="right">

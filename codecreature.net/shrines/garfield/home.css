@@ -1,0 +1,61 @@
+#no-reading {
+	position: relative;
+	display: flex;
+	margin-top: -100px;
+	width: calc(100% + (var(--padding-x) * 2));
+	margin-left: calc(-1 * var(--padding-x));
+	margin-right: calc(-1 * var(--padding-x));
+}
+#no-reading img {
+	flex-shrink: 0;
+	display: block;
+	max-width: min(100%, 40vw);
+}
+#no-reading .aha {
+	position: absolute;
+	height: 100%;
+	left: 0;
+	bottom: 0;
+	display: flex;
+	align-items: flex-end;
+}
+#no-reading .aha:focus-visible { outline: none; }
+#no-reading .aha .wrapper {
+	pointer-events: none;
+	overflow: hidden;
+}
+#no-reading .aha img {
+	transform: translate(-30%, 75%) scale(1, .5);
+	@media screen and (prefers-reduced-motion: no-preference) { transition: transform .13s; }
+}
+#no-reading .aha:hover img, #no-reading .aha:active img, #no-reading .aha:focus-visible img {
+	opacity: 1;
+	transform: translate(0px, 0px) scale(1);
+}
+#no-reading .grass {
+	pointer-events: none;
+	background-image: url('images/no_reading_tile.png');
+	background-position: bottom;
+	background-repeat: repeat-x;
+	background-size: auto 100%;
+	width: 0px;
+	flex-grow: 1;
+}
+main > .center {
+	padding-bottom: 0;
+}
+
+#best-garfield {
+	img { max-width: 100%; }
+	@media screen and (width >= 1200px) {
+		position: absolute;
+		left: calc(50% + min(26%,300px)); top: 180px;
+		max-width: 20%
+	}
+	@media screen and (width < 1200px) {
+		display: inline-block;
+		max-width: 50%;
+		margin-top: 1em;
+		text-align: center;
+	}
+}
