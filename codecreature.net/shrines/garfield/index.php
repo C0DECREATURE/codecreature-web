@@ -60,11 +60,11 @@
 				</section>
 				
 				<a id="best-garfield" href="/best-garfield">
-					<img src="images/best_garfield_1980.png" alt="My favorite Garfield is... 1980 Comics! What's yours?">
+					<img src="images/best_garfield_1980.png" alt="My favorite Garfield is 1980 Comics! What's yours?">
 				</a>
 				
 				<div id="no-reading">
-					<img class="sign" src="images/no_reading.png">
+					<img class="sign" src="images/no_reading.png" alt="No Sign Reading">
 					<div class="grass"></div>
 					<a class="aha" href="/garfield/comics/?year=2017&num=328"><div class="wrapper"><img src="images/no_reading_aha.png"></div></a>
 				</div>
