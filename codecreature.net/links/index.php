@@ -140,7 +140,7 @@
 										</div>
 										<div class="face -back">
 											<?php if (!empty($i["disc"])) { ?>
-											<div class="disc"><img src="<?php echo str_replace(".","_cd.",$src); ?>" alt=""></div>
+											<div class="disc"><img src="<?php echo str_replace(".","_disc.",$src); ?>" alt=""></div>
 											<?php } ?>
 										</div>
 										</div>
