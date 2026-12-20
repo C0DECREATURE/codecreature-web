@@ -1,0 +1,210 @@
+
+/* Base Container */
+#pixel-club-pixelnplay .tooltip {
+	transition: transform var(--transition-speed), bottom var(--transition-speed);
+}
+#pixel-club-pixelnplay a.wrapper:is(:hover,:focus-visible) { scale: 1; }
+#pixel-club-pixelnplay a.wrapper:is(:hover,:focus-visible) .tooltip { left: 75%; bottom: 145%; scale: 2; }
+#pixel-club-pixelnplay .pixel-club-images {
+  --cont-padding: 100px;
+  padding-left: var(--cont-padding);
+  padding-right: var(--cont-padding);
+	
+  .game {
+		--width: 100px;
+		--height: 120px;
+		--depth: 29px;
+		--disc-bg: rgba(28, 28, 28, 0.6);
+		--disc-side-bg: black;
+		--disc-side-text: white;
+    display: inline-flex;
+    align-items: end;
+    justify-content: center;
+    position: relative;
+    vertical-align: bottom;
+    transition: .2s;
+  }
+	.game.cd {
+		--width: 90px;
+		--height: 90px;
+		--depth: 10px;
+	}
+	.game.dvd {
+		--width: 90px;
+		--height: 120px;
+		--depth: 8px;
+	}
+	.game.switch {
+		--width: 54px;
+		--height: 88px;
+		--depth: 10px;
+		--disc-bg: rgba(255, 255, 255, 0.6);
+		--disc-side-bg: white;
+		--disc-side-text: black;
+	}
+}
+
+/* 3D Box */
+#pixel-club-pixelnplay {
+	.game {
+		width: var(--width);
+		perspective: 500px;
+		position: relative;
+		transition: .8s;
+		height: var(--height);
+		translate: 0 20px;
+	}
+	.box {
+		--font-size: calc(var(--depth) * .8);
+		position: absolute;
+		bottom: 20px;
+		left: 50%;
+		transform-style: preserve-3d;
+		transition: .3s;
+		transform: translateY(calc(var(--height) * -.5)) translateZ(-10px) rotateY(0deg);
+
+		.side-title {
+			font-size: var(--font-size);
+			width: 100%;
+			text-wrap: nowrap;
+			line-height: var(--depth);
+			margin: auto;
+			text-align: left;
+			overflow: hidden;
+			text-overflow: ellipsis;
+		}
+	}
+	
+	.box .face {
+		position: absolute;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		background: var(--disc-bg);
+		transition: .2s;
+	}
+
+	.box .-front {
+		width: var(--width);
+		height: var(--height);
+		transform: translate(-50%, -50%) rotateY(0deg) translateZ(calc(var(--depth) * .5));
+
+		img:hover {
+			scale: 1;
+		}
+	}
+
+	.box .-left {
+		width: var(--depth);
+		height: var(--height);
+		transform: translate(-50%, -50%) rotateY(90deg) translateZ(calc(var(--width) * .5));
+	}
+
+	.box .-top {
+		width: var(--width);
+		height: var(--depth);
+		transform: translate(-50%, -50%) rotateX(90deg) translateZ(calc(var(--height) * .5));
+	}
+
+	.box .-bottom {
+		width: var(--width);
+		height: var(--depth);
+		transform: translate(-50%, -50%) rotateX(-90deg) translateZ(calc(var(--height) * .5));
+	}
+
+	.box .-right {
+		width: var(--depth);
+		height: var(--height);
+		transform: translate(-50%, -50%) rotateY(-90deg) translateZ(calc(var(--width) * .5));
+		background: var(--disc-side-bg);
+		color: var(--disc-side-text);
+		writing-mode: vertical-rl;
+		text-orientation: mixed;
+		justify-content: flex-start;
+		align-items: center;
+	}
+
+	.box .-back {
+		width: var(--width);
+		height: var(--height);
+		transform: translate(-50%, -50%) rotateY(180deg) translateZ(calc(var(--depth) * .5));
+		transform-style: preserve-3d;
+	}
+	
+	a.wrapper:is(:hover,:focus-visible) .box {
+		scale: 1.5;
+		bottom: 10%;
+		transform: translateY(calc(calc(var(--height) * -.5) - 20px)) translateZ(0px) rotateY(0deg);
+	}
+
+	a.wrapper:is(:hover,:focus-visible) .box.openable .face:not(.-back) {
+		translate: calc(var(--width) * -1) 0 0;
+	}
+
+	/* disc inside box (optional) */
+	.disc {
+		position: absolute;
+		width: calc(var(--width) * .8);
+		height: calc(var(--width) * .8);
+		aspect-ratio: 1;
+		transition: .2s;
+		left: 50%;
+		top: 50%;
+		translate: -50% -50%;
+		transform-style: preserve-3d;
+		transform: scaleX(-1) translateZ(calc(var(--depth) * -.5));
+
+		img {
+			max-width: 100%;
+			max-height: 100%;
+			position: absolute;
+			left: 50%;
+			top: 50%;
+			translate: -50% -50%;
+		}
+	}
+	
+	.game.cd .disc, .game.dvd .disc {
+		animation: pnp-rotate-cd infinite linear 10s;
+		animation-play-state: paused;
+	}
+
+	a.wrapper:is(:hover,:focus-visible) .box.openable .disc { animation-play-state: running; }
+	
+	/* 3D Rotating Box */
+	.box.rotate {
+		animation: pnp-rotate-dd linear 10s infinite;
+	}
+
+	a.wrapper:is(:hover,:focus-visible) .box.rotate {
+		animation: pnp-rotate-front linear .25s forwards;
+	}
+	a.wrapper:is(:hover,:focus-visible) .box.rotate.openable {
+		transform: translateY(calc(var(--height) * -.5)) translateZ(-10px) rotateY(0deg);
+	}
+}
+
+/* Animations */
+@keyframes pnp-rotate-dd {
+  from {
+    transform: translateY(calc(var(--height) * -.5)) translateZ(-10px) rotateY(0deg);
+  }
+  to {
+    transform: translateY(calc(var(--height) * -.5)) translateZ(-10px) rotateY(360deg);
+  }
+}
+
+@keyframes pnp-rotate-front {
+  to {
+    transform: translateY(calc(var(--height) * -.5)) translateZ(-10px) rotateY(0deg);
+  }
+}
+
+@keyframes pnp-rotate-cd {
+  from {
+		rotate: 0deg;
+	}
+	to {
+    rotate: 360deg;
+  }
+}

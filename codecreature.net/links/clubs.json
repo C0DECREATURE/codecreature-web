@@ -24,6 +24,10 @@
 			{"img":"gianthalo.png", "link":"", "alt":"Gestroi \"Halo\" by me"},
 			{"img":"cherryblossom.png", "link":"", "alt":"Cherry Blossom Isopod by me"},
 			{"img":"cherryblossom_flowers.png", "link":"", "alt":"Cherry Blossom Isopod by me"},
+			{"img":"emberbee.gif", "link":"https://winbrodanska.neocities.org/fun/pixelcliques", "alt":"Ember Bee Isopod by Winslow"},
+			{"img":"greenspot.gif", "link":"https://winbrodanska.neocities.org/fun/pixelcliques", "alt":"Yellow Ghost Isopod by Winslow"},
+			{"img":"yellowghost.gif", "link":"https://winbrodanska.neocities.org/fun/pixelcliques", "alt":"Yellow Ghost Isopod by Winslow"},
+			{"img":"moocow.gif", "link":"https://winbrodanska.neocities.org/fun/pixelcliques", "alt":"Moo Cow Isopod by Winslow"},
 			{"img":"therift1.png", "link":"https://therift.vip/pages/network/cliques/isopals.html", "alt":"Rubber Ducky by Juette"},
 			{"img":"therift2.gif", "link":"https://therift.vip/pages/network/cliques/isopals.html", "alt":"Juette"},
 			{"img":"gloomygoose13.gif", "link":"https://gloomygoose13.neocities.org/", "alt":"Bean"},
@@ -159,6 +163,17 @@
 			{"img":"monamies.gif", "link":"monamies.neocities.org/", "alt":"monamies"},
 			{"img":"scarydog.gif", "link":"scary.dog/", "alt":"Scary Dog"},
 			{"img":"hillhouse.gif", "link":"hillhouse.neocities.org/", "alt":"Rosie"}
+		]
+	},
+	{
+		"name":"pixel n play",
+		"link":"infini.gay/fun/pixel-clubs/pixel-n-play/",
+		"button": "png",
+		"joined":true,
+		"adopted":[
+			{"img":"acnh.png", "link":"", "alt":"ACNH by me", "game":"Animal Crossing", "type":"switch", "disc":true},
+			{"img":"forbiddensolitaire.png", "link":"winbrodanska.neocities.org/", "alt":"Forbidden Solitaire by Winslow", "game":"Forbidden Solitaire", "type":"cd", "disc":true, "color":"35, 19, 81", "sideText":"#fdb50c"},
+			{"img":"hollowknight.png", "link":"north-south-pole.neocities.org/", "alt":"Hollow Knight by August", "game":"Hollow Knight", "type":"dvd", "disc":false}
 		]
 	},
 	{

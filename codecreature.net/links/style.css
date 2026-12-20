@@ -198,15 +198,18 @@ main > .sidebar {
 	gap: .25em;
 }
 
+#pixel-clubs a, #clubs-to-join a { display: inline-block; }
 #pixel-clubs .body a.wrapper, #clubs-to-join .body a.wrapper { position: relative; }
 #pixel-clubs h4, #clubs-to-join h4 { text-align: center; }
 #pixel-clubs .tooltip, #clubs-to-join .tooltip {
+	--transition-speed: .25s;
 	position: absolute;
-	bottom: calc(100% + 5px);
+	bottom: 100%;
+	margin-bottom: 5px;
 	left: 50%;
 	transform-origin: bottom center;
 	transform: translateX(-50%) scale(0);
-	transition: transform .25s;
+	transition: transform var(--transition-speed);
 	background: black;
 	font-family: 'Courier New','Courier',serif;
 	font-weight: bold;
@@ -216,7 +219,7 @@ main > .sidebar {
 	-webkit-box-sizing: border-box; -moz-box-sizing: border-box; box-sizing: border-box;
 }
 /* display and animate on hover or keyboard focus */
-#pixel-clubs a:is(:hover,:focus-visible) .tooltip, #clubs-to-join a:is(:hover,:focus-visible) .tooltip {
+#pixel-clubs a.wrapper:is(:hover,:focus-visible) .tooltip, #clubs-to-join a.wrapper:is(:hover,:focus-visible) .tooltip {
 	display: block;
 	transform: translateX(-50%) scale(1);
 }

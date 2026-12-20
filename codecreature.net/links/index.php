@@ -25,7 +25,8 @@
 		<script src="/codefiles/typing-quirks.min.js"></script>
 		
 		<!--this page's stylesheet-->
-		<link href="style.css?fileversion=20261113" rel="stylesheet" type="text/css" media="all">
+		<link href="style.css?fileversion=20261218" rel="stylesheet" type="text/css" media="all">
+		<link href="pixelnplay.css?fileversion=20261218" rel="stylesheet" type="text/css" media="all">
 		
 		<script>
 			if (!window.location.hash) window.location.hash = "#clubs";
@@ -107,12 +108,46 @@
 							return !isset($c["joined"]) || $c["joined"];
 						}
 						
-						function insertClubEntry($n,$i) { ?>
+						function insertClubEntry($n,$i) {
+							$src = str_starts_with($i["img"],"/") ? $i["img"] : "/graphix/clubs/".$n."/".$i["img"];
+							?>
 							<a href="<?php echo fullLink($i["link"]); ?>" target="_blank"
 								class="wrapper"
 								style="<?php if (!empty($i["style"])) echo $i["style"]; ?>"
 							>
-								<img src="<?php echo str_starts_with($i["img"],"/") ? $i["img"] : "/graphix/clubs/".$n."/".$i["img"]; ?>" alt="<?php echo $i["alt"]; ?>">
+								<?php if ($n == "pixelnplay") { ?>
+								<div class="game <?php echo empty($i["type"]) ? "" : $i["type"];?>" style="<?php
+									echo empty($i["h"]) ? "" : "--height: ".$i["h"]."px;";
+									echo empty($i["w"]) ? "" : "--width: ".$i["w"]."px;";
+									echo empty($i["d"]) ? "" : "--depth: ".$i["d"]."px;";
+								?>">
+										<div class="box rotate <?php echo empty($i["disc"]) ? "" : "openable"; ?>" style="<?php
+											echo empty($i["color"]) ? "" : "--disc-bg: rgba(".$i["color"].", .6);";
+											
+											if (!empty($i["sideText"])) echo "--disc-side-text: ".$i["sideText"].";";
+											
+											if (!empty($i["sideColor"])) echo "--disc-side-bg: rgb(".$i["sideColor"].");";
+											else if (!empty($i["color"])) echo "--disc-side-bg: rgb(".$i["color"].");";
+										?>">
+										<div class="face -front">
+											<img src="<?php echo $src; ?>" alt="">
+										</div>
+										<div class="face -left"></div>
+										<div class="face -top"></div>
+										<div class="face -bottom"></div>
+										<div class="face -right">
+											<p class="side-title"><?php echo $i["game"]; ?></p>
+										</div>
+										<div class="face -back">
+											<?php if (!empty($i["disc"])) { ?>
+											<div class="disc"><img src="<?php echo str_replace(".","_cd.",$src); ?>" alt=""></div>
+											<?php } ?>
+										</div>
+										</div>
+									</div>
+								<?php } else { ?>
+								<img src="<?php echo $src; ?>" alt="<?php echo $i["alt"]; ?>">
+								<?php } ?>
 								<div class="tooltip" aria-hidden="true">
 									<?php echo str_contains($i["alt"]," by ") || !empty($i["nocred"]) ? $i["alt"] : "by ".$i["alt"]; ?>
 								</div>
