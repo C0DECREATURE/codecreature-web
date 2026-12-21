@@ -98,6 +98,12 @@ $illustrations = [
 		"description"=>"Colored pencil and pastel illustration",
 		"credit"=>"by Louis Wain, c. 1881-1939"
 	],
+	[
+		"img"=>"walters_hours.png",
+		"name"=>"Marginalia beast",
+		"description"=>"illustration from the Book of Hours, <a href='https://www.thedigitalwalters.org/Data/WaltersManuscripts/html/W88/'>Walters Manuscript W.88</a>, fol. 115v",
+		"credit"=>"c. 1300-1310 CE"
+	],
 	/* NOT ADDED YET
 	[
 		"img"=>"",
@@ -170,9 +176,34 @@ $objects = [
 		"credit"=>"c. 500 BC – 1500 CE"
 	],
 	[
+		"img"=>"greek_star_necklace.png",
+		"name"=>"Gold and glass bead necklace",
+		"description"=>"from ancient Greece",
+		"credit"=>"c. 5th - 3rd century BC",
+		"footer"=>"found via <a href='https://tmblr.co/Zy89Eu2IzKJJn'>archaicwonder</a>'s blog"
+	],
+	[
+		"img"=>"buccellati_bug.png",
+		"name"=>"Insect brooch",
+		"description"=>"gold and tourmaline with ruby eyes, sold on <a href='https://www.sothebys.com/en/auctions/ecatalogue/2004/important-jewels-n08011/lot.202.html'>Sotheby's</a>",
+		"credit"=>"by Buccellati"
+	],
+	[
+		"img"=>"memento_mori.png",
+		"name"=>"Memento Mori Skull",
+		"description"=>"carved from ivory with two reliquary compartments, sold on <a href='https://www.sothebys.com/en/auctions/ecatalogue/2017/old-master-sculpture-works-of-art-l17231/lot.124.html'>Sotheby's</a>",
+		"credit"=>"c. 17th century"
+	],
+	[
+		"img"=>"wax_cat.png",
+		"name"=>"Cat and bird",
+		"description"=>"painted miniature waxworks from Pennsylvania, sold on <a href='https://www.sothebys.com/en/buy/auction/2023/the-santore-collection-important-americana/rare-paint-decorated-wax-work-of-a-cat-and-bird'>Sotheby's</a>",
+		"credit"=>"c. early 19th century"
+	],
+	[
 		"img"=>"ornate_ship.png",
 		"name"=>"Gold ship pendant",
-		"description"=>"from a collection at <a href='https://www.metmuseum.org/art/collection/search/197151'>The Met</a>",
+		"description"=>"from the collection of <a href='https://www.metmuseum.org/art/collection/search/197151'>The Met</a>",
 		"credit"=>"by Alfred André, c. late 19th century"
 	],
 	[

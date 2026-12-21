@@ -239,7 +239,7 @@ main {
 	}
 	&:not(:has(.clip-area)):after { content: ''; }
 	
-	img:not(.hover-hide) { position: relative; }
+	img:not(.hover-hide, .hover-show) { position: relative; }
 }
 
 .open-on-load { display: none; }

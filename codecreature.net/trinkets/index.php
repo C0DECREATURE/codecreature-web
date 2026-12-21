@@ -23,8 +23,8 @@
 		<script src="/codefiles/page-settings.min.js?fileversion=20261004"></script>
 		
 		<!--this page's stylesheets-->
-		<link href="trinkets-default.css?fileversion=20261212" rel="stylesheet" type="text/css" media="all">
-		<link href="my-stuff.css?fileversion=20261212" rel="stylesheet" type="text/css" media="all">
+		<link href="trinkets-default.css?fileversion=20261221" rel="stylesheet" type="text/css" media="all">
+		<link href="my-stuff.css?fileversion=20261221" rel="stylesheet" type="text/css" media="all">
 		<link href="book.css?fileversion=202612083" rel="stylesheet" type="text/css" media="all">
 		<link href="background.css?fileversion=202612112" rel="preload" type="text/css" as="style" onload="this.rel='stylesheet'">
 		<!-- this page's scripts -->
@@ -234,6 +234,7 @@
 				<!-- bottom center ribbon -->
 				<div class="vertical-ribbon" style="left: 828px; top: 1982px; height: 800px; width: 90px; rotate: 90deg;"></div>
 				
+				<img src="images/kuzu_pin.png" alt="" style="left: 1300px; top: 2274px; rotate: -13deg; scale: .800;">
 				<img src="images/tapestry_rabbits.png" alt="" style="rotate: 5deg; left: 1132px; top: 1934px; rotate: -8deg; scale: .800;">
 				<img src="images/crochet_star.png" alt="" style="rotate: -8deg; left: -700px; top: -290px;">
 				
@@ -410,10 +411,10 @@
 				<!----------------- BOTTOM LEFT ------------------>
 				
 				<!-- TAROT HERMIT -->
-				<div class="container interactive" style="left: -485px; top: 1787px; scale: .800; filter: none;
-				clip-path: polygon(24% 83%, 25% 0%, 96% 0%, 97% 23%, 72% 38%, 64% 80%, 100% 87%, 100% 100%, 0% 100%, 0% 86%);">
+				<div class="container interactive clipped" style="left: -474px; top: 1813px; scale: .9; filter: none;">
 					<img src="images/tarot_hermit.png" alt="" style="filter: var(--shadow);">
 					<img class="hover-show" src="images/tarot_hermit_on.png" alt="">
+					<div class="clip-area" style="clip-path: polygon(68% 54%, 28% 53%, 26% 13%, 35% 0%, 95% 0%, 98% 23%, 77% 32%);"></div>
 				</div>
 				
 				<img src="images/star_goose.png" alt="" style="left: -69px; top: 1307px;">
@@ -424,15 +425,15 @@
 				<img src="images/soprano_scream.png" alt="" style="rotate: 19deg; left: 82px; top: 1684px;">
 				<img src="images/swan_bead.png" alt="" style="rotate: 20deg; left: 213px; top: 1645px;">
 				<img src="images/louisville_bottle.png" alt="" style="left: 175px; top: 1795px; scale: .800;">
-				<img src="images/fat_ant.png" alt="" style="left: 133px; top: 2044px; rotate: 130deg;">
+				<img src="images/fat_ant.png" alt="" style="left: 169px; top: 2000px; rotate: 130deg;">
 				<div id="insect-lamp" class="container clipped"
 				onclick="this.querySelector('.light').classList.toggle('hidden');" style="left: -193px; top: 1461px; scale: .800">
 					<div class="light hidden"></div>
 					<img src="images/insect_lamp.png" alt="">
 				</div>
-				<img src="images/ancient_idol.png" alt="" style="left: -263px; top: 1997px; scale: .800;">
+				<img src="images/ancient_idol.png" alt="" style="left: -198px; top: 2004px; scale: .800;">
 				
-				<div class="container" style="left: -140px; top: 2128px;">
+				<div class="container" style="left: -110px; top: 2133px;">
 					<img src="images/suits_die.png" alt="">
 					<img class="findable" data-findable-type="crown" src="images/suits_die_crown.png" alt="">
 				</div>
@@ -465,6 +466,11 @@
 						rotate: <?php echo ($MoonAgeFraction * 164) + 20; ?>deg">
 				</div>
 				
+				<img class="passthrough" src="images/black_wing.png" alt="" style="left: -544px; top: 2227px; rotate: -29deg; transform: scaleX(-1); scale: .800;">
+				<img src="images/pressed_flower_tulip.png" alt="" style="left: -107px; top: 2045px; rotate: 4deg; scale: .800;">
+				<img class="passthrough" src="images/memento_mori.png" alt="" style="left: -472px; top: 2091px; scale: .800;">
+				<img src="images/wax_cat.png" alt="" style="left: -421px; top: 2400px; scale: .800;">
+				
 				<div class="container" style="left: 60px; top: 2273px; scale: .800;">
 					<img src="images/lion_puppet.png" alt="">
 					<div class="findable container clipped" data-findable-type="crown">
@@ -477,13 +483,14 @@
 				<img src="images/knotwork_cats.png" alt="" style="left: 892px; top: 1998px; scale: .800;">
 				
 				<img class="findable" data-findable-type="moon" src="images/moon_embroidery.png" alt="" style="left: 1073px; top: 2147px; rotate: -7deg; scale: .800;">
-				
 				<img src="images/zsolnay_cat.png" alt="" style="left: 865px; top: 2188px; scale: .800;">
 				
 				<!----------------- BOTTOM RIGHT ------------------>
 				
 				<!-- black fern ribbon -->
 				<div class="vertical-ribbon" style="left: 2124px; top: 442px; height: calc(var(--page-height) * 1.5); width: 90px;"></div>
+				
+				<img class="findable" data-findable-type="humanimal" src="images/walters_hours.png" alt="" style="left: 1072px; top: 2457px; rotate: 0deg; scale: .800;">
 				
 				<!-- GOLD RECTANGLE WINDOW -->
 				<div class="wrapper" style="left: 1536px; top: 1239px;"><div class="window window-80">
@@ -510,6 +517,8 @@
 				<img class="findable" data-findable-type="humanimal" src="images/fat_caterpillar.png" alt="" style="rotate: 10deg; left: 1865px; top: 1813px;">
 				
 				<img class="findable" data-findable-type="moon" src="images/moon_lady.png" alt="" style="left: 1480px; top: 2104px; scale: .800; clip-path: polygon(59% 0%, 76% 0%, 100% 16%, 100% 52%, 64% 100%, 23% 100%, 0% 74%, 0% 63%, 45% 43%);">
+				
+				<img src="images/buccellati_bug.png" alt="" style="left: 1481px; top: 1910px; scale: .800;">
 				
 				<img src="images/ornate_ship_chain.png" alt="" style="z-index: -1; left: 1720px; top: 1390px; scale: .800;">
 				<button id="ship" class="interactive swing-animate" style="left: 1540px; top: 1636px; scale: .800;">

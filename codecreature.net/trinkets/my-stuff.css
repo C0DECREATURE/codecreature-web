@@ -449,7 +449,7 @@ body.iSpy.defaultCursor {
 }
 #findables ol .count { display: inline-block; min-width: .6em; text-align: right; }
 #findables ol .name { position: relative; }
-#findables ol .done { opacity: .87; }
+#findables ol .done { opacity: .6; }
 #findables ol .done .name:after {
 	content: '';
 	display: block;
