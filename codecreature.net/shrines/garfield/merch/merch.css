@@ -327,6 +327,7 @@
 	.off, .on { filter: none; pointer-events: none; }
 }
 .lights-off #light-switch .on { display: none; }
+.lights-off .pendulum-clock { filter: brightness(0.5); }
 
 .lights-off main:after, .lights-off #shelves .item:after, .lights-off #shelves .lamp .glow {
 	content: '';

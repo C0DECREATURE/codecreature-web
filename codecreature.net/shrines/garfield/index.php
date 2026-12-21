@@ -24,13 +24,6 @@
 		<!-- typing quirk alt text -->
 		<script src="/codefiles/typing-quirks.min.js?fileversion=20260410"></script>
 		
-		<!-- load jQuery -->
-		<script src="https://ajax.googleapis.com/ajax/libs/jquery/1/jquery.min.js?fileversion=20260410"></script>
-		<!-- load navigation -->
-		<script> $(function(){ $("#nav-wrapper").load("/shrines/garfield/nav.txt"); }); </script>
-		<!-- load right bar -->
-		<script> $(function(){ $("#right-bar-wrapper").load("/shrines/garfield/right.txt"); }); </script> 
-		
 		<!--this page's stylesheet-->
 		<link href="style.css?fileversion=20261219" rel="stylesheet" type="text/css" media="all">
 		<link href="home.css?fileversion=20261219" rel="stylesheet" type="text/css" media="all">
@@ -44,6 +37,7 @@
 		
 		<main>
 			<div id="nav-wrapper" class="left">
+				<?php include "nav.php"; ?>
 			</div>
 			
 			<div class="center">
@@ -71,6 +65,7 @@
 			</div>
 			
 			<div id="right-bar-wrapper" class="right">
+				<?php include "right.php"; ?>
 			</div>
 			
 		</main>

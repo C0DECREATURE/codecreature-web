@@ -2,20 +2,26 @@
 	<button class="pause-button" onclick="document.getElementById('stamps').classList.toggle('pause');"></button>
 	<div class="marquee-wrapper" onclick="document.getElementById('stamps').classList.toggle('pause');">
 		<div class="marquee-track">
-			<img src="/graphix/stamps/garf-yknow.png" alt="">
-			<img src="/graphix/stamps/not-immune-to-propoganda-garf.png" alt="">
-			<img src="/graphix/stamps/garfsplat.png" alt="">
-			<img src="/graphix/stamps/garf_caffeine.png" alt="">
-			<img src="/graphix/stamps/garf_pirate.gif" alt="">
-			<img src="/graphix/stamps/garf_soup.png" alt="">
-			<img src="/graphix/stamps/garf_grump.png" alt="">
-			<img src="/graphix/stamps/garf_nap_attack.png" alt="">
-			<img src="/graphix/stamps/garf_sunbeam.png" alt="">
-			<img src="/graphix/stamps/garf_chainsaw.png" alt="">
-			<img src="/graphix/stamps/garf_tp.png" alt="">
-			<img src="/graphix/stamps/garf_electricity.png" alt="">
-			<img src="/graphix/stamps/garf_spoon.png" alt="">
-			<img src="/graphix/stamps/garf_flying.png" alt="">
+			<?php
+			$stamps = [
+				"garf-yknow.png",
+				"not-immune-to-propoganda-garf.png",
+				"garfsplat.png",
+				"garf_caffeine.png",
+				"garf_pirate.gif",
+				"garf_soup.png",
+				"garf_grump.png",
+				"garf_nap_attack.png",
+				"garf_sunbeam.png",
+				"garf_chainsaw.png",
+				"garf_tp.png",
+				"garf_electricity.png",
+				"garf_spoon.png",
+				"garf_flying.png",
+			];
+			shuffle($stamps);
+			foreach ($stamps as $s) echo "<img src='/graphix/stamps/$s' alt=''>";
+			?>
 		</div>
 		<div class="marquee-track-2"></div>
 	</div>

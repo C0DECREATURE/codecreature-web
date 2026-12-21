@@ -25,9 +25,6 @@
 		<!-- typing quirk alt text -->
 		<script src="/codefiles/typing-quirks.min.js?fileversion=20260715"></script>
 		
-		<!-- load jQuery -->
-		<script src="https://ajax.googleapis.com/ajax/libs/jquery/1/jquery.min.js?fileversion=20260715"></script>
-		
 		<!--this page's stylesheet-->
 		<link href="../style.css?fileversion=20260715" rel="stylesheet" type="text/css" media="all">
 		<link href="style.css?fileversion=20260715" rel="stylesheet" type="text/css" media="all">
@@ -39,7 +36,7 @@
 		<a class="skip-to-content" href="#content">skip to content</a>
 		
 		<main>
-			<div id="nav-wrapper" class="left"><?php include "../nav.txt"; ?></div>
+			<div id="nav-wrapper" class="left"><?php include "../nav.php"; ?></div>
 			
 			<div class="center">
 				<div class="container">
@@ -87,7 +84,7 @@
 				</div>
 			</div>
 			
-			<div id="right-bar-wrapper" class="right"><?php include "../right.txt"; ?></div>
+			<div id="right-bar-wrapper" class="right"><?php include "../right.php"; ?></div>
 		</main>
 		
 	</body>

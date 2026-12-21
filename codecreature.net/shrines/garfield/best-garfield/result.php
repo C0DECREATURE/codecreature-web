@@ -81,7 +81,7 @@ if ($result = mysqli_query($poll_conn,$sql)) {
 		
 		<main>
 			<div id="nav-wrapper" class="left">
-				<?php include "../nav.txt"; ?>
+				<?php include "../nav.php"; ?>
 			</div>
 			
 			<div class="center">
@@ -213,7 +213,7 @@ if ($result = mysqli_query($poll_conn,$sql)) {
 			</div>
 			
 			<div id="right-bar-wrapper" class="right">
-				<?php include "../right.txt"; ?>
+				<?php include "../right.php"; ?>
 			</div>
 		</main>
 		
