@@ -83,17 +83,17 @@
 			max-width: 65%;
 		}
 		
-		> img:hover, > img:focus-visible, .wrapper:has(> img:hover), .wrapper:has(> img:focus-visible) {
+		> img:hover, > img:focus-visible,
+		:not(.clock) img:hover, :not(.clock) img:focus-visible,
+		.clock:hover, .clock:has(:focus-visible) {
 			scale: 1.1;
-		}
-		> img:hover, > img:focus-visible, .wrapper > img:hover, .wrapper > img:focus-visible {
 			filter:
 				drop-shadow(3px 4px 2px rgba(0,0,0,.2))
 				drop-shadow(0 0 3px var(--white))
 				drop-shadow(0 0 2px var(--white))
 				drop-shadow(0 0 2px var(--white));
-			outline: 0px;
 		}
+		:focus-visible { outline: 0px; }
 	}
 	
 	td:first-of-type { width: calc(var(--size)*.9); }

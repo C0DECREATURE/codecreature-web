@@ -36,7 +36,7 @@
 		
 		<!--this page's stylesheets-->
 		<link href="../style.css?fileversion=20260410" rel="stylesheet" type="text/css" media="all">
-		<link href="merch.css?fileversion=20260410" rel="stylesheet" type="text/css" media="all">
+		<link href="merch.css?fileversion=20261221" rel="stylesheet" type="text/css" media="all">
 		<!-- shelf table resize script --
 		<script src="merchShelf.js?fileversion=20260410"></script>-->
 	</head>
