@@ -15,6 +15,7 @@ h1, h2 {
 	font-family: "Super Comic", sans-serif;
 	color: var(--d-blue);
 	margin: 0;
+	font-weight: normal;
 }
 h1 { font-size: min(2.5rem, 11vw); }
 h2 { font-size: min(2rem, 10vw); }
@@ -24,7 +25,6 @@ a.child-page {
 }
 a.child-page .bubble {
 	border: 4px var(--bubble-bg) solid;
-	font-weight: bold;
 	font-size: min(1.5rem,8vw);
 	text-wrap: nowrap;
 }
