@@ -5,7 +5,7 @@
 		<script>
 			// if the link was to the neocities page, redirect to codecreature.net
 			if ( window.location.hostname.includes('codecreature.neocities.org') ) {
-				window.location = 'codecreature.net/garfield';
+				window.location.hostname = window.location.hostname.replace('codecreature.neocities.org','codecreature.net');
 			}
 		</script>
 	</head>
