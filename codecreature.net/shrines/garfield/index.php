@@ -54,20 +54,20 @@
 				</div>
 				
 				<section id="content" class="whitebox">
-					<a href="comics/?year=random&num=today"><img src="images/comics_ad.gif" alt="Free! Today's Comic"></a>
+					<a href="comics/?year=random&num=today"><img src="images/comics_ad.gif" alt="Today's Comic"></a>
 					<a href="merch/"><img style="max-height: 150px;" src="images/items_ad.gif" alt="New Items"></a>
-					<a href="games/"><img src="images/games_ad.gif" alt="New! Garfield Games"></a>
+					<a href="games/"><img src="images/games_ad.gif" alt="Garfield Games"></a>
 				</section>
 				
-				<a id="best-garfield" href="/best-garfield">
+				<div id="best-garfield"><a href="/best-garfield">
 					<img src="images/best_garfield_1980.png" alt="My favorite Garfield is 1980 Comics! What's yours?">
-				</a>
+				</a></div>
 				
-				<div id="no-reading">
+				<div id="no-reading"><div class="wrapper">
 					<img class="sign" src="images/no_reading.png" alt="No Sign Reading">
 					<div class="grass"></div>
 					<a class="aha" href="/garfield/comics/?year=2017&num=328"><div class="wrapper"><img src="images/no_reading_aha.png"></div></a>
-				</div>
+				</div></div>
 			</div>
 			
 			<div id="right-bar-wrapper" class="right">
