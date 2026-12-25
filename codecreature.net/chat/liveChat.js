@@ -117,7 +117,7 @@ function loadOlderChat(seekMessage) {
 	$.get("/chat/loader.php?" + query, function(data){
 			content = data;
 			$('#messages').append(content);
-			document.getElementById('loading-older-popup').classList.add('hidden')
+			//document.getElementById('loading-older-popup').classList.add('hidden')
 			updateLoadOlder();
 			if (typeof(seekMessage) == "number") { jumpToMessage(seekMessage); }
 	});

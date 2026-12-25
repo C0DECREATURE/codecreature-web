@@ -63,6 +63,7 @@
 		<?php
 		echo pageLink("general","General Chat");
 		echo pageLink("worms","Worm Games");
+		echo pageLink("garfield","Garfield");
 		?>
 		
 		<h2>Info Pages</h2>

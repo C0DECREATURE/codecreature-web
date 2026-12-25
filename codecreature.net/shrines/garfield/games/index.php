@@ -25,6 +25,7 @@
 		<script src="/codefiles/typing-quirks.min.js?fileversion=20260707"></script>
 		
 		<!--this page's stylesheet-->
+		<link href="../palette.css?fileversion=20260707" rel="stylesheet" type="text/css" media="all">
 		<link href="../style.css?fileversion=20260707" rel="stylesheet" type="text/css" media="all">
 		<link href="games.css?fileversion=20260707" rel="stylesheet" type="text/css" media="all">
 	</head>

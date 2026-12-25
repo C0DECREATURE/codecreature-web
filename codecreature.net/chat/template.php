@@ -52,6 +52,11 @@ $user_auth = getAuthorization($user_id);
 		<!--chat stylesheet-->
 		<link href="/chat/chat.css?fileversion=202611192" rel="stylesheet" type="text/css" media="all">
 		
+		<?php if ($chat_table == "garf_chat") { ?>
+			<link href="/shrines/garfield/palette.css?fileversion=20261225" rel="stylesheet" type="text/css" media="all">
+			<link href="/shrines/garfield/chat.css?fileversion=20261225" rel="stylesheet" type="text/css" media="all">
+		<?php } ?>
+		
 		<!-- jQuery -->
 		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
     <!-- chat code -->

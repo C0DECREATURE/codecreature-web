@@ -65,6 +65,7 @@ if ($result = mysqli_query($poll_conn,$sql)) {
 		<script src="/codefiles/typing-quirks.min.js?fileversion=20260719"></script>
 		
 		<!--this page's stylesheet-->
+		<link href="../palette.css?fileversion=20260719" rel="stylesheet" type="text/css" media="all">
 		<link href="../style.css?fileversion=20260719" rel="stylesheet" type="text/css" media="all">
 		<link href="style.css?fileversion=20260719" rel="stylesheet" type="text/css" media="all">
 		<link href="result.css?fileversion=20261015" rel="stylesheet" type="text/css" media="all">

@@ -7,6 +7,7 @@
 	<a class="yellowbutton" href="/garfield/merch">Merch</a>
 	<a class="yellowbutton hidden" href="/garfield/posters">Posters</a>
 	<a class="yellowbutton" href="/garfield/games">Games</a>
+	<a class="yellowbutton" href="/chat/garfield">Chat</a>
 	<a class="yellowbutton" href="/shrines">Shrines</a>
 	<a class="yellowbutton" href="/">Home</a>
 </nav>

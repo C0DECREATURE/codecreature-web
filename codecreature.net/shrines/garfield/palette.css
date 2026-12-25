@@ -1,0 +1,43 @@
+:root {
+	--black: black;
+	--white: white;
+	--orange: #faa419;
+	--l-yellow: #f5e99f;
+	--yellow: #ffff66;
+	--l-blue: #7bfefc;
+	--blue: #74b8d4;
+	--d-blue: #1da1d2;
+	--red: #cc0000;
+	--l-purple: #f3c6fe;
+	--purple: #d399f0;
+	--d-purple: #660066;
+	--teal: #32ca97;
+	--sidebar-color: var(--teal);
+	--default-border: 3px var(--black) solid;
+	--default-shadow: -3px 3px var(--black);
+}
+
+.page-settings, #page-settings-contents, #open-nav-button {
+	--open-button-fill: var(--black);
+	--open-button-background: var(--yellow);
+	--open-button-border: 2px var(--black) solid;
+	--background: var(--white);
+	--header-popup: var(--white);
+	--border: var(--default-border);
+	--outline: 0px;
+	--color: var(--black);
+	--accent: var(--black);
+}
+#page-settings-contents {
+	border-radius: 1rem;
+	padding-top: 1.5rem;
+	font-family: 'Comic Sans MS', 'Comic Sans', sans-serif;
+	margin: 2em 1em 0 0;
+	max-width: min(90vw, 18.5em);
+	label, button {
+		font-family: 'Garfield', 'Comic Sans MS', 'Comic Sans', sans-serif;
+		font-weight: bold;
+		font-size: .9rem;
+		&:hover { color: var(--red); }
+	}
+}

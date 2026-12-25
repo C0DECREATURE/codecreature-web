@@ -1,0 +1,77 @@
+/* modify these on other pages to change colors */
+.chatbox {
+	--bg: var(--l-yellow);
+	--borders: var(--black);
+	--header: var(--orange);
+	--header-text: var(--black);
+	--header-hover: var(--white);
+	--bubble-bg: var(--white);
+	--bubble-shadow: var(--black);
+	--bubble-text: var(--black);
+	--link: var(--red);
+	--link-hover: var(--orange);
+	--username: var(--black);
+	--mod: var(--pink);
+	--mod-border: var(--ll-pink);
+	--admin: var(--d-orange);
+	--admin-border: var(--yellow);
+	--pronouns: var(--blue);
+	--input-box-bg: var(--white);
+	--input-box-focus: var(--white);
+	--input-box-text: var(--black);
+	--input-box-focus-text: var(--orange);
+	--send-bg: var(--orange);
+	--send: var(--black);
+	--send-hover: var(--white);
+	--font: 'Yet R', sans-serif;
+	--select-bg: var(--black);
+	--select-text: var(--white);
+	
+	--popup-submit: var(--black);
+	--popup-submit-hover: var(--orange);
+	--popup-cancel: var(--red);
+	--popup-cancel-hover: var(--orange);
+	
+	/* variables for popup boxes (optional) */
+	--popup-radius: 1rem;
+	--popup-bg: var(--bubble-bg);
+	--popup-border: 4px var(--borders) solid;
+	--popup-header: var(--header);
+}
+
+body { color: var(--black); }
+
+* { scrollbar-color: var(--yellow) var(--orange); }
+[popover] { color: var(--black); }
+
+#page-settings-contents {
+	border-radius: 0 0 1rem 1rem;
+	margin-top: 0;
+}
+
+.message .bubble {
+	border: var(--default-border) !important; /* override admin styling, etc */
+}
+.message .bubble > .content {
+	a, a:link, a:visited { color: var(--red); }
+	a:hover { color: var(--orange); }
+}
+
+#new-message button[type="submit"] {
+	border-left: var(--default-border);
+}
+
+.message .date { color: var(--orange); opacity: 1; }
+
+#loading-older-popup:after {
+	content: '';
+	display: block; 
+	position: absolute;
+	bottom: calc(100% - 1.2em); left: 15%;
+	background-image: url('http://localhost/graphix/deco/garfspin.gif');
+	background-size: 100% auto;
+	background-position: bottom;
+	background-repeat: no-repeat;
+	width: 70%;
+	aspect-ratio: 595/673;
+}
