@@ -19,7 +19,7 @@
 		<script>//fonts.load('');</script>
 		
 		<!--this page's stylesheet-->
-		<link href="style.css?fileversion=20261103" rel="stylesheet" type="text/css" media="all">
+		<link href="style.css?fileversion=20261225" rel="stylesheet" type="text/css" media="all">
 	</head>
 	
 	<!-----------BODY------------------->
@@ -30,7 +30,7 @@
 		</nav>
 		
 		<main id="content" class="scene">
-			<div id="fridge">
+			<div class="fridge" id="fridge1">
 				<img class="bg" src="fridge.png" alt="">
 				
 				<div class="cube fridge-cube">
@@ -121,7 +121,25 @@
 				
 				<img class="bg-top" src="fridge_handles.png" alt="">
 			</div>
-			<!-- end of fridge -->
+			<!-- end of fridge 1 -->
+			
+			<div class="fridge" id="fridge2">
+				<img class="bg" src="fridge2.png" alt="">
+				
+				<div class="cube fridge-cube">
+					<!-- FRONT -->
+					<div class="cube-face cube-face-front"><div class="wrapper">
+						
+					</div></div>
+					
+					<!-- LEFT SIDE -->
+					<div class="cube-face cube-face-left"><div class="wrapper">
+					</div></div>
+				</div>
+				
+				<img class="bg-top" src="fridge2_handles.png" alt="">
+			</div>
+			<!-- end of fridge 2 -->
 		</main>
 	</body>
 	<!--------------END BODY------------->
