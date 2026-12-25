@@ -24,17 +24,17 @@
 			{"img":"gianthalo.png", "link":"", "alt":"Gestroi \"Halo\" by me"},
 			{"img":"cherryblossom.png", "link":"", "alt":"Cherry Blossom Isopod by me"},
 			{"img":"cherryblossom_flowers.png", "link":"", "alt":"Cherry Blossom Isopod by me"},
-			{"img":"emberbee.gif", "link":"https://winbrodanska.neocities.org/fun/pixelcliques", "alt":"Ember Bee Isopod by Winslow"},
-			{"img":"greenspot.gif", "link":"https://winbrodanska.neocities.org/fun/pixelcliques", "alt":"Yellow Ghost Isopod by Winslow"},
-			{"img":"yellowghost.gif", "link":"https://winbrodanska.neocities.org/fun/pixelcliques", "alt":"Yellow Ghost Isopod by Winslow"},
-			{"img":"moocow.gif", "link":"https://winbrodanska.neocities.org/fun/pixelcliques", "alt":"Moo Cow Isopod by Winslow"},
-			{"img":"therift1.png", "link":"https://therift.vip/pages/network/cliques/isopals.html", "alt":"Rubber Ducky by Juette"},
-			{"img":"therift2.gif", "link":"https://therift.vip/pages/network/cliques/isopals.html", "alt":"Juette"},
-			{"img":"gloomygoose13.gif", "link":"https://gloomygoose13.neocities.org/", "alt":"Bean"},
-			{"img":"sisyphus.gif", "link":"https://sisyphus.nekoweb.org/", "alt":"elo"},
-			{"img":"suumelle.png", "link":"https://suumelle.nekoweb.org/trinkets", "alt":"Suumelle"},
-			{"img":"antikrist.gif", "link":"https://antikrist.lol/", "alt":"Kristin"},
-			{"img":"scribblecloud.png", "link":"https://scribblecloud.art/#linkslink", "alt":"Scrib"}
+			{"img":"emberbee.gif", "link":"winbrodanska.neocities.org/fun/pixelcliques", "alt":"Ember Bee Isopod by Winslow"},
+			{"img":"greenspot.gif", "link":"winbrodanska.neocities.org/fun/pixelcliques", "alt":"Yellow Ghost Isopod by Winslow"},
+			{"img":"yellowghost.gif", "link":"winbrodanska.neocities.org/fun/pixelcliques", "alt":"Yellow Ghost Isopod by Winslow"},
+			{"img":"moocow.gif", "link":"winbrodanska.neocities.org/fun/pixelcliques", "alt":"Moo Cow Isopod by Winslow"},
+			{"img":"therift1.png", "link":"therift.vip/pages/network/cliques/isopals.html", "alt":"Rubber Ducky by Juette"},
+			{"img":"therift2.gif", "link":"therift.vip/pages/network/cliques/isopals.html", "alt":"Juette"},
+			{"img":"gloomygoose13.gif", "link":"gloomygoose13.neocities.org/", "alt":"Bean"},
+			{"img":"sisyphus.gif", "link":"sisyphus.nekoweb.org/", "alt":"elo"},
+			{"img":"suumelle.png", "link":"suumelle.nekoweb.org/trinkets", "alt":"Suumelle"},
+			{"img":"antikrist.gif", "link":"antikrist.lol/", "alt":"Kristin"},
+			{"img":"scribblecloud.png", "link":"scribblecloud.art/#linkslink", "alt":"Scrib"}
 		]
 	},
 	{
@@ -53,7 +53,7 @@
 	},
 	{
 		"name":"mantodea meadow",
-		"link":"https://ssaviorsfanon.neocities.org/",
+		"link":"ssaviorsfanon.neocities.org/",
 		"button": "gif",
 		"joined":true,
 		"adopted":[
@@ -74,7 +74,13 @@
 			{"img":"dollarchive.gif", "link":"dollarchive.neocities.org", "alt":"The Doll Archive"},
 			{"img":"antikrist.gif", "link":"antikrist.lol", "alt":"Antikrist", "style":"margin-bottom: -2px;"},
 			{"img":"hillhouse.png", "link":"hillhouse.neocities.org/cliques", "alt":"hill house"},
-			{"img":"lotus-cube.png", "link":"lotus-cube.neocities.org", "alt":"Moth"}
+			{"img":"lotus-cube.png", "link":"lotus-cube.neocities.org", "alt":"Moth"},
+			{"img":"krissatiel.gif", "link":"krissatiel.neocities.org/", "alt":"Krissa"},
+			{"img":"mysteryslug.png", "link":"mysteryslug.com/", "alt":"Mystery Slug"},
+			{"img":"pastelhello.png", "link":"pastelhello.com/", "alt":"pastelhello"},
+			{"img":"pastelhello_cake.png", "link":"pastelhello.com/", "alt":"pastelhello"},
+			{"img":"artwork.gif", "link":"artwork.neocities.org/cliques", "alt":"Artwork"},
+			{"img":"chaoticgoode.png", "link":"chaoticgoode.neocities.org/cliques6", "alt":"Chaotic Goode"}
 		]
 	},
 	{
@@ -106,8 +112,10 @@
 			{"img":"freaksaint.gif", "link":"freaksaint.neocities.org/pixels", "alt":"Harvey"},
 			{"img":"lina.gif", "link":"amalinalai.github.io/precipice/toybox/?z=cliques", "alt":"Lina"},
 			{"img":"kuup.gif", "link":"kuupzone.neocities.org", "alt":"Kuup"},
+			{"img":"anion.gif", "link":"anion.neocities.org/pixelclubs", "alt":"Anion"},
 			{"img":"solaria.png", "link":"solaria.neocities.org", "alt":"Solaria"},
-			{"img":"sweetcharm.gif", "link":"sweetcharm.net/.CuteDesktop/Website/cliques/cliques.html", "alt":"sweetcharm", "style": "margin-bottom: -4px; margin-top: -8px;"}
+			{"img":"sweetcharm.gif", "link":"sweetcharm.net/.CuteDesktop/Website/cliques/cliques.html", "alt":"sweetcharm", "style": "margin: -8px -4px -4px 0px;"},
+			{"img":"hillhouse_aisha.gif", "link":"hillhouse.neocities.org/", "alt":"hillhouse", "style": "margin-bottom: -3px; margin-top: -8px;"}
 		]
 	},
 	{
