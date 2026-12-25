@@ -16,6 +16,8 @@ Redirect 301 /nepeta /shrines/homestuck/nepeta
 Redirect 301 /homestuck-ships /shrines/homestuck/shipping
 
 Redirect 301 /shrines/garf /garfield
+Redirect 301 /garfield/chat /chat/garfield
+Redirect 301 /chat/garf /chat/garfield
 
 Redirect 301 /teeth /shrines/teeth
 Redirect 301 /tangy /shrines/tangy
