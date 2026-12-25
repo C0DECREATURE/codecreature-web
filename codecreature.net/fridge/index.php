@@ -62,9 +62,13 @@
 						
 						<!-- BOTTOM FRIDGE DOOR -->
 						
+						<img class="art full-viewable" src="art/Ssaviorsfanon_codecreature_backrooms.png" alt="" style="top:40%;left:19%;rotate:-12deg;"
+							data-credit="/uid/109" data-credit-label="Ssaviorsfanon"
+							data-caption="catnip in the backrooms!">
+						
 						<img class="art full-viewable" src="art/Ssaviorsfanon_virus.png" alt="" style="top:38%;left:37%;rotate:-11deg;z-index:3;"
 							data-credit="/uid/109" data-credit-label="Ssaviorsfanon"
-							data-caption="<a href='/404'>virus</a>!! my beloved little error child, look how cute this pose is...">
+							data-caption="<a href='/ocs/virus'>virus</a>!! my beloved little error child, look how cute this pose is...">
 						
 						<img class="art full-viewable" src="art/Fan1_Jeremy_worm_halloween.png" alt="" style="top:41%;left:59%;rotate:18deg;"
 							data-credit="/uid/56" data-credit-label="Fan1_Jeremy"
@@ -105,9 +109,13 @@
 							data-credit="/uid/109" data-credit-label="Ssaviorsfanon"
 							data-caption="<a href='/games/worm-race'>worm</a> unity">
 						
-						<img class="art narrow full-viewable" src="art/Fan1_Jeremy_cheese_munch.png" alt="" style="top:72%;left:18%;rotate:12deg;"
+						<img class="art narrow full-viewable" src="art/Fan1_Jeremy_cheese_munch.png" alt="" style="top:72%;left:18%;rotate:12deg;z-index:1;"
 							data-credit="/uid/56" data-credit-label="Fan1_Jeremy"
 							data-caption="<a href='/games/worm-race#yellow'>string cheese</a> consumes">
+						
+						<img class="art full-viewable" src="art/B_nice_to_wormZ_insane_cheese.png" alt="" style="top:76%;left:37%;"
+							data-credit="/uid/57" data-credit-label="B_nice_to_wormZ"
+							data-caption="<a href='/games/worm-race#yellow'>string cheese</a>">
 					</div></div>
 				</div>
 				
