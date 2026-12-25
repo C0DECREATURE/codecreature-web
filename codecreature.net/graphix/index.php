@@ -1085,7 +1085,8 @@
 					<p>want more backgrounds? try these:<br>
 						<a href="https://sadgrl.online/webmastery/downloads/tiledbgs" target="_blank">sadgrl</a> /
 						<a href="https://background-tiles.com/" target="_blank">background-tiles.com</a> /
-						<a href="https://internetbee.neocities.org/graphics/patterns/" target="_blank">internetbee</a>
+						<a href="https://internetbee.neocities.org/graphics/patterns/" target="_blank">internetbee</a> /
+						<a href="https://hekate2.github.io/website-tools/archive/backgrounds.html" target="_blank">hekate</a>
 					</p>
 				</header>
 				<div class="gallery block-grid">
