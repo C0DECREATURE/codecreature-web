@@ -68,7 +68,7 @@ body { color: var(--black); }
 	display: block; 
 	position: absolute;
 	bottom: calc(100% - 1.2em); left: 15%;
-	background-image: url('http://localhost/graphix/deco/garfspin.gif');
+	background-image: url('/graphix/deco/garfspin.gif');
 	background-size: 100% auto;
 	background-position: bottom;
 	background-repeat: no-repeat;
