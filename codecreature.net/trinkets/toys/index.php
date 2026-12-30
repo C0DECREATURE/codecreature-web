@@ -23,9 +23,9 @@
 		<script src="/codefiles/page-settings.min.js?fileversion=20261010"></script>
 		
 		<!--this page's stylesheets-->
-		<link href="../trinkets-default.css?fileversion=20261212" rel="stylesheet" type="text/css" media="all">
-		<link href="../credits.css?fileversion=20261212" rel="stylesheet" type="text/css" media="all">
-		<link href="style.css?fileversion=20261212" rel="stylesheet" type="text/css" media="all">
+		<link href="../trinkets-default.css?fileversion=20261230" rel="stylesheet" type="text/css" media="all">
+		<link href="../credits.css?fileversion=20261230" rel="stylesheet" type="text/css" media="all">
+		<link href="style.css?fileversion=20261230" rel="stylesheet" type="text/css" media="all">
 		<link href="aquarium.css?fileversion=20261010" rel="stylesheet" type="text/css" media="all">
 		<!-- this page's scripts -->
 		<script src="../loading.js?fileversion=20261212"></script>
