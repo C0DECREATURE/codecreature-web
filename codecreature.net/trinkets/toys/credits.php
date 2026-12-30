@@ -125,6 +125,11 @@ function getSectionHash($str) {
 		<p>Most images have been edited and downsized from their original resolutions. If you would like a copy of any original full-resolution transparent files, feel free to send a <a href="/chat/general">chat message</a> or <a href="mailto:admin@codecreature.net">email</a><i>!</i></p>
 	</section>
 	
+	<section id="blogs" class="credit-section">
+		<header><h3>Code Snippets</h3></header>
+		Code and image edits for the aquarium and capsule machine are my own work. You're welcome to reference them for your own projects!
+	</section>
+	
 	<?php foreach ($credSections as $s) {
 		$desc = empty($s[2]) ? "" : $s[2];
 		insertSection($s[0],$s[1],$desc); 
