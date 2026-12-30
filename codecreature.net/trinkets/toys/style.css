@@ -1,6 +1,6 @@
 :root {
 	--page-width: 1920px;
-	--page-height: 1400px;
+	--page-height: 1700px;
 	--text: #000;
 	--link-text: #32556a;
 	--link-hover: #131745;
@@ -108,3 +108,52 @@ body {
 }
 
 #garfield:hover img, #garfield:focus img, #garfield:focus-visible img { scale: 1.1; }
+
+#capsule-machine img { left: 0; top: 0; }
+#capsule-machine .handle, #capsule-machine .front { filter: none; }
+#capsule-machine .inside {
+	position: absolute;
+	width: 74%;
+  height: 41%;
+  left: 16%;
+  top: 26%;
+}
+#capsule-machine .inside > .wrapper { width: 100%; height: 100%; position: relative; }
+#capsule-machine .tray img, #capsule-machine .inside img { max-width: 150px; }
+#capsule-machine .inside img { top: initial; transition: bottom .4s; }
+#capsule-machine .inside img.drop { bottom: -50% !important; }
+#capsule-machine .inside img.shake { animation: capsule-shake var(--shakeSpeed) infinite; }
+@keyframes capsule-shake {
+	0% { transform: translateY(0px); }
+	50% { transform: translateY(var(--shake)); }
+	100% { transform: translateY(0px); }
+}
+#capsule-machine .handle-button {
+	width: 29%;
+  aspect-ratio: 1;
+  position: absolute;
+  left: 41.5%;
+  top: 71%;
+  border-radius: 50%;
+}
+#capsule-machine .handle {
+	transform-origin: 57% 81.2%;
+	@media screen and (prefers-reduced-motion: no-preference) { transition: rotate .15s linear; }
+}
+#capsule-machine.dispensing .handle { rotate: -90deg; }
+#capsule-machine .tray {
+	width: 21%;
+  height: 19%;
+  position: absolute;
+  left: 76%;
+  bottom: 11%;
+	display: flex; justify-content: center; align-items: flex-end;
+}
+#capsule-machine .tray img {
+	position: relative;
+	@media screen and (prefers-reduced-motion: no-preference) { animation: capsule-tray .2s forwards; }
+}
+@keyframes capsule-tray {
+	from { opacity: .3; rotate: -10deg; transform: translate(-15px, -30px); }
+	to { opacity: 1; rotate: 0deg; transform: translateY(0px); }
+}

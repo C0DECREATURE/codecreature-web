@@ -24,6 +24,7 @@
 		
 		<!--this page's stylesheets-->
 		<link href="../trinkets-default.css?fileversion=20261212" rel="stylesheet" type="text/css" media="all">
+		<link href="../credits.css?fileversion=20261212" rel="stylesheet" type="text/css" media="all">
 		<link href="style.css?fileversion=20261212" rel="stylesheet" type="text/css" media="all">
 		<link href="aquarium.css?fileversion=20261010" rel="stylesheet" type="text/css" media="all">
 		<!-- this page's scripts -->
@@ -49,6 +50,8 @@
 				</button>
 			</div>
 		</nav>
+		
+		<?php include "credits.php"; ?>
 			
 		<div id="load-screen"><div class="wrapper">
 			<img src="../images/waiting_room.png" alt="">
@@ -74,22 +77,6 @@
 					<div class="paper-popout"><span>Credits</span></div>
 					<img src="/graphix/stickers/mrs-grossman-floppy-yellow.png">
 				</button>
-				<div popover="" id="credits"><div class="wrapper">
-					<h2>Credits</h2>
-					
-					<h4>Backgrounds</h4>
-					<ul>
-						<li><a href="https://internetbee.neocities.org/graphics/patterns#beady-faces">Perler bead smiley faces</a> by internetbee</li>
-					</ul>
-					
-					<h4>Misc</h4>
-					<ul>
-						<li><a href="https://www.tumblr.com/777polaris/804345126909509632?source=share">Alphabet beads</a> from 777polaris</li>
-					</ul>
-					
-					<br><button class="close" popovertarget="credits">Close</button>
-				</div></div>
-				<!-- end credits -->
 				
 				<div class="container stack" style="left: 1455px; top: 25px; rotate: 5deg; scale: -0.7 0.7;">
 					<img src="images/rainbow_cats_patch_tiling_top.png" alt="">
@@ -123,6 +110,7 @@
 				<img src="images/inflatable_chair.png" alt="" style="left: 533px; top: 509px; scale: 0.800;">
 				<img src="images/whale_shark.png" alt="" style="left: 625px; top: 611px; rotate: -9deg; scale: 0.800">
 				<img class="sticker" src="/graphix/stickers/sandylion-fuzzy-hat-1.png" alt="" style="left: 595px; top: 568px; scale: -.6 .6; rotate: -36deg;">
+				<img src="images/tiny_sandcastle.png" alt="" style="left: 544px; top: 756px; scale: 0.800">
 				
 				<img src="images/hungry_caterpillar.png" alt="" style="left: 710px; top: 882px; scale: 0.800">
 				
@@ -137,12 +125,14 @@
 				</a>
 				<img class="sticker" src="/graphix/stickers/sandylion-fuzzy-hat-3.png" alt="" style="left: 1374px; top: -22px; scale: .5;">
 				
+				<img src="images/hearts_pin.png" alt="" style="left: 1462px; top: 398px; rotate: 5deg; scale: 0.800;">
 				<img src="/graphix/pinbacks/friend.png" alt="" style="left: 1434px; top: 313px; rotate: -10deg; scale: .6">
 				<img src="/graphix/pinbacks/little_treat.png" alt="" style="left: 1591px; top: 29px; rotate: 2deg; scale: .5">
 				<img src="/graphix/pinbacks/glad.png" alt="" style="left: 1753px; top: 85px; rotate: 13deg; scale: .6">
 				<img src="/graphix/pinbacks/bugs_scream.png" alt="" style="left: 1651px; top: 129px; rotate: -10deg; scale: .6">
 				
 				<img class="sticker" src="/graphix/stickers/sandylion-clown-2.png" alt="" style="left: 991px; top: 681px; scale: 0.800;">
+				<img src="images/apple_ants.png" alt="" style="left: 1167px; top: 576px; scale: 0.800">
 				<img src="images/block_tower.png" alt="" style="left: 1386px; top: 407px; scale: 0.800;">
 				<img class="sticker" src="/graphix/stickers/sandylion-bubble-bunny-1.png" alt="" style="left: 1316px; top: 781px; scale: 0.800;">
 				
@@ -181,7 +171,69 @@
 						})();
 					</script>
 				</div>
+				<img class="passthrough" src="images/rough_snailfish.png" alt="" style="left: 863px; top: 1148px; scale: 0.800;">
 				<img src="images/sea_angel_globe.png" alt="" style="left: 405px; top: 1184px; scale: 0.800;">
+				
+				<div id="capsule-machine" class="container" style="left: 1209px; top: 755px; scale: 0.500;">
+					<img class="back" src="images/capsule_machine/back.png" alt="">
+					
+					<div class="inside"><div class="wrapper">
+						<!-- CAPSULE MACHINE ITEMS GO HERE -->
+						<img src="images/capsule_machine/button_apple.png" alt="" style="bottom: 16%; left: 15%;">
+						<img src="images/capsule_machine/marble_01.png" alt="" style="bottom: 5%; left: 8%;">
+						<img src="images/capsule_machine/marble_02.png" alt="" style="bottom: 5%; left: 25%;">
+						<img src="images/capsule_machine/marble_03.png" alt="" style="bottom: 5%; left: 40%;">
+						<img src="images/capsule_machine/marble_04.png" alt="" style="bottom: 5%; left: 70%;">
+					</div></div>
+					
+					<img src="images/capsule_machine/main.png" alt="">
+					<img class="handle" src="images/capsule_machine/handle.png" alt="">
+					<div class="tray"></div>
+					<img class="front" src="images/capsule_machine/front.png" alt="">
+					<button class="handle-button" aria-label="capsule machine"></button>
+					<script>
+						(()=>{
+							let el = document.getElementById('capsule-machine');
+							let handle = el.querySelector('.handle-button');
+							let tray = el.querySelector('.tray');
+							let shakePx = [12,5]; // max and min object shake amounts in pixels
+							let shakeSpeed = [230,120]; // max and min shake speed in milliseconds
+							// dispense on handle click
+							handle.addEventListener('click',()=>{
+								if (!el.classList.contains('dispensing')) {
+									el.classList.add('dispensing');
+									
+									// return random number between first and second array values
+									function randomBetween(arr) {
+										return Math.floor(Math.random() * (arr[0] - arr[1] + 1) + arr[1]);
+									}
+									
+									// dispense a random item from inside the machine
+									function dispenseRandom() {
+										let dispenseIndex = Math.floor(Math.random() * items.length);
+										items[dispenseIndex].classList.add('drop');
+										setTimeout(()=>{
+											tray.innerHTML = "<img src='" + items[dispenseIndex].src + "' alt=''>";
+										}, 280);
+									}
+									
+									let items = el.querySelector('.inside').querySelectorAll('img:not(.drop)');
+									if (items.length > 0) {
+										for (let i = 0; i < items.length; i++) {
+											items[i].style.setProperty('--shake', randomBetween(shakePx) + "px");
+											items[i].style.setProperty('--shakeSpeed', (randomBetween(shakeSpeed) / 1000) + "s");
+											items[i].classList.add('shake');
+											setTimeout(()=>{items[i].classList.remove('shake');},500);
+										}
+										setTimeout(dispenseRandom, 500);
+									}
+									// register that capsule is done dispensing
+									setTimeout(()=>{el.classList.remove('dispensing');},800);
+								}
+							});
+						})();
+					</script>
+				</div>
 			</div>
 		</div></main>
 	</body>
