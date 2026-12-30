@@ -54,6 +54,9 @@ function dragElement(elmnt) {
 		}
 	}
 	
+	// set initial
+	dragElementBy(0,0);
+	
 	function dragElementBy(dx,dy) {
 		// lock dragging to prevent going too far off screen
 		let top = elmnt.offsetTop - dy;

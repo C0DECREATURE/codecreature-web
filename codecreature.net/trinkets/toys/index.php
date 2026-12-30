@@ -244,5 +244,5 @@
 	<!--------------END BODY------------->
 	
 	<!-- script to enable the dragging movement -->
-	<script src="../trinkets-draggable.js?fileversion=20261010"></script>
+	<script src="../trinkets-draggable.js?fileversion=20261230"></script>
 </html>
