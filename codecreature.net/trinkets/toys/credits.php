@@ -17,7 +17,7 @@ $objects = [
 	[
 		"img"=>"capsule_machine/main.png",
 		"name"=>"Capsule machine toy",
-		"credit"=>"by <a href='https://www.amazon.com/dp/B0DPWMZ662?th=1'>Skirfy</a>"
+		"credit"=>"sold by <a href='https://www.amazon.com/dp/B0DPWMZ662?th=1'>Skirfy</a>"
 	],
 ];
 
@@ -26,6 +26,16 @@ $backgrounds = [
 		"img"=>"/graphix/bg/perler_smiles_green.png",
 		"name"=>"Perler bead smiley faces",
 		"credit"=>" by <a href='https://internetbee.neocities.org/graphics/patterns#beady-faces'>internetbee</a>"
+	],
+	[
+		"img"=>"/graphix/bg/fauxfur_white.jpg",
+		"name"=>"Faux fur",
+		"credit"=>" by <a href='https://internetbee.neocities.org/graphics'>internetbee</a>"
+	],
+	[
+		"img"=>"/graphix/bg/water.png",
+		"name"=>"Water texture",
+		"credit"=>" by <a href='https://www.deviantart.com/berserkitty/art/Seamless-Cartoon-styled-Water-Texture-743787929'>Berserkitty</a>"
 	],
 ];
 
@@ -111,19 +121,8 @@ function getSectionHash($str) {
 	</section>
 	
 	<section class="credit-section">
-		<p>Credit provided for anything I've been able to trace to its original source. Also includes fun facts and story snippets about some of the objects.</p>
+		<p>Credit provided for anything I've been able to trace to its original source.</p>
 		<p>Most images have been edited and downsized from their original resolutions. If you would like a copy of any original full-resolution transparent files, feel free to send a <a href="/chat/general">chat message</a> or <a href="mailto:admin@codecreature.net">email</a><i>!</i></p>
-	</section>
-	
-	<section id="blogs" class="credit-section">
-		<header><h3>Transparent PNG Blogs</h3></header>
-		These are some of my favorites for sourcing things!
-		<ul>
-			<li><a href="https://snailspng.tumblr.com/">snailspng</a></li>
-			<li><a href="https://oldjewelryfeed.tumblr.com/">oldjewelryfeed</a></li>
-			<li><a href="https://www.tumblr.com/lupineshieldmaiden">lupineshieldmaiden</a></li>
-			<li><a href="https://www.tumblr.com/png-magician">png-magician</a></li>
-		</ul>
 	</section>
 	
 	<?php foreach ($credSections as $s) {

@@ -94,6 +94,8 @@
 				
 				<div id="water-blob" class="blob parallax parallax-reverse" data-parallax-scale="-.25" style="rotate: 11deg; left: 38px; top: 226px; background-position: 0px 0px, 122px 0px, 61px 0px;"></div>
 				
+				<div id="carpet-blob" class="blob" style="rotate: 11deg; left: 9px; top: 521px;"></div>
+				
 				<img src="images/squares_rug.png" alt="" style="left: -60px; top: 783px; rotate: -11deg; scale: 0.800;">
 				
 				<img src="images/strawberry_granny_square.png" alt="" style="left: 474px; top: 43px; scale: 0.800;">
@@ -173,6 +175,8 @@
 				</div>
 				<img class="passthrough" src="images/rough_snailfish.png" alt="" style="left: 863px; top: 1148px; scale: 0.800;">
 				<img src="images/sea_angel_globe.png" alt="" style="left: 405px; top: 1184px; scale: 0.800;">
+				
+				<div id="pastel-blob" class="blob" style="rotate: -113deg; left: 1085px; top: 781px;"></div>
 				
 				<div id="capsule-machine" class="container" style="left: 1209px; top: 755px; scale: 0.500;">
 					<img class="back" src="images/capsule_machine/back.png" alt="">

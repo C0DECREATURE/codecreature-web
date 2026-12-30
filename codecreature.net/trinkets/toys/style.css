@@ -106,6 +106,18 @@ body {
 	background-size: 300px;
 	mask: url('clip-paths/mats_blob.svg');
 }
+#carpet-blob {
+	width: 1300px;
+	background-image: url('/graphix/bg/arcade-circles.png');
+	background-size: 300px;
+	mask: url('clip-paths/carpet_blob.svg');
+}
+#pastel-blob {
+	width: 1300px;
+	background-image: url('/graphix/bg/pastel_space_stickers.png');
+	background-size: 300px;
+	mask: url('clip-paths/pastel_blob.svg');
+}
 
 #garfield:hover img, #garfield:focus img, #garfield:focus-visible img { scale: 1.1; }
 
