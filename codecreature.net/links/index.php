@@ -62,19 +62,12 @@
 			<div class="main-container container-box" id="clubs">
 				<header><h2>webrings & clubs</h2></header>
 				<div class="content">
-						<!--
-						<header><h3>webrings</h3></header>
-						<div id="transring" class="hidden">
-							<script type="text/javascript" src="https://transring.neocities.org/onionring-variables.js"></script>
-							<script type="text/javascript" src="https://transring.neocities.org/onionring-widget.js"></script>
-							<script type="text/javascript" src="/links/webrings/transring-catgender.js"></script>
-						</div>-->
 					<section id="webrings">
 						<header><h3>webrings</h3></header>
 						<div class="body">
 							<div class="wrapper">
 								<script src="https://transring.neocities.org/ring.js"></script>
-								<script type="text/javascript" src="/links/webrings/transring/catgender.js"></script>
+								<script src="/links/webrings/transring/catgender.js?fileversion=20270101"></script>
 							</div>
 						</div>
 					</section>
