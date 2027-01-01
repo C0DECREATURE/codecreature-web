@@ -117,7 +117,7 @@ function getSeasonByDate($year,$month,$database = true) {
 function getCurSeason() {
 	$month = date("m");
 	$year = date("Y");
-	if(intval($year) >= 2026 && intval($month) >= 6) {
+	if(intval($year) >= 2026) {
 		return getSeasonByDate($year,$month);
 	} else {
 		return getSeason('beta');
