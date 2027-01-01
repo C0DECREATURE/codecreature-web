@@ -26,9 +26,9 @@
 				"description" => "",
 			],
 			[ // oliveen
-				"name" => "oliveen",
+				"name" => "olliveen",
 				"url" => "https://olliveen.neocities.org/",
-				"button" => "oliveen.gif",
+				"button" => "olliveen.gif",
 				"description" => "gorgeous site with lots of interesting things to explore! <u class='tq'>ive</u> spent a LOT of time on here its <u class='tq' data='great'>gr8</u>",
 			],
 			[ // Umaneko Toon Lab
@@ -92,9 +92,9 @@
 				"description" => '3D modeled navigation rooms and hidden pages to explore in a dark industrial style',
 			],
 			[ // moonkitty
-				"name" => "moonkitty",
+				"name" => "ninaction",
 				"url" => "https://ninacti0n.neocities.org/",
-				"button" => "moonkitty.jpg",
+				"button" => "ninaction.gif",
 				"description" => 'art site packed with color, custom assets, dithering effects, and lots of cool little side pages',
 			],
 			[ // yapi
