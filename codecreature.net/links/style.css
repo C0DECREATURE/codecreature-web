@@ -168,6 +168,7 @@ main > .sidebar {
 }
 
 #webrings .body { text-align: center; }
+#webrings .body > .wrapper { display: flex; justify-content: center; }
 
 #clubs-to-join .body { margin-bottom: .5em; }
 .pixel-club-images {

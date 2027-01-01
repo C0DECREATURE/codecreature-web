@@ -25,7 +25,7 @@
 		<script src="/codefiles/typing-quirks.min.js"></script>
 		
 		<!--this page's stylesheet-->
-		<link href="style.css?fileversion=20261218" rel="stylesheet" type="text/css" media="all">
+		<link href="style.css?fileversion=20261230" rel="stylesheet" type="text/css" media="all">
 		<link href="pixelnplay.css?fileversion=20261218" rel="stylesheet" type="text/css" media="all">
 		
 		<script>
@@ -72,7 +72,7 @@
 					<section id="webrings">
 						<header><h3>webrings</h3></header>
 						<div class="body">
-							<div id="transring">
+							<div class="wrapper">
 								<script src="https://transring.neocities.org/ring.js"></script>
 								<script type="text/javascript" src="/links/webrings/transring/catgender.js"></script>
 							</div>
