@@ -72,7 +72,10 @@
 					<section id="webrings">
 						<header><h3>webrings</h3></header>
 						<div class="body">
-							<script src="https://transring.neocities.org/ring.js"></script>
+							<div id="transring">
+								<script src="https://transring.neocities.org/ring.js"></script>
+								<script type="text/javascript" src="/links/webrings/transring/catgender.js"></script>
+							</div>
 						</div>
 					</section>
 					<section id="pixel-clubs">
